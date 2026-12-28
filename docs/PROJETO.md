@@ -62,14 +62,12 @@ Coordenar, estruturar e alimentar todo o ecossistema **CamperTwins**:
 ## 4. Arquitetura Técnica e Pendências
 
 - **Repositório:** `DelcioCorreia/campertwins` (GitHub, branch `main`).
-- **Domínio:** `campertwins.pt` registado em `dominios.pt`, com DNS gerido na **Cloudflare** (`kara.ns.cloudflare.com`, `trevor.ns.cloudflare.com`, zona `848e68fed75c2b8b54c311b959166b45`).
-- **Alojamento:** **GitHub Pages** (`CNAME: www.campertwins.pt`).
+- **Domínio:** `campertwins.pt` registado em `dominios.pt`, com DNS e HTTPS (`Full` + `Always Use HTTPS`) geridos na **Cloudflare** (`kara.ns.cloudflare.com`, `trevor.ns.cloudflare.com`, zona `848e68fed75c2b8b54c311b959166b45`).
+- **Alojamento:** **GitHub Pages** (`CNAME: www.campertwins.pt`, sem dependência da Netlify).
 - **Supabase:** Projeto `campertwins` (`ref: qyluhuenpuqtysdjbpoc`, região `eu-west-3`, plano gratuito).
   - `assets/js/config.js` ligado com URL e chave pública (`sb_publishable_...`).
-  - Tabela `public.contactos` criada com RLS (apenas `INSERT` público validado; `SELECT`/`UPDATE`/`DELETE` bloqueados a `anon` e `authenticated`).
-- **Pendências conhecidas:**
-  1. **Auth OAuth (Google) na Supabase:** Login por email + palavra-passe já funciona; decidiu-se manter apenas **Google** (+ email/password), sem Facebook/Apple/Instagram. Falta configurar o Client ID/Secret do projeto Google Cloud `campertwins-pt` em **Authentication → Providers → Google** na Supabase e adicionar `https://www.campertwins.pt/trabalhar-na-estrada/` às Redirect URLs.
-  2. **Desligar Netlify:** Assim que o GitHub Pages emitir o certificado HTTPS, ativar `Enforce HTTPS` e remover o site na Netlify.
+  - **Login ativo:** Google OAuth (projeto Google Cloud `campertwins-pt`, publicado) + Email/Palavra-passe. Sem Facebook, Apple ou Instagram.
+  - **Contactos:** Tabela `public.contactos` com RLS ativo (apenas `INSERT` público validado; `SELECT`/`UPDATE`/`DELETE` bloqueados a `anon` e `authenticated`).
 
 ---
 
@@ -78,4 +76,4 @@ Coordenar, estruturar e alimentar todo o ecossistema **CamperTwins**:
 - **2026-12-20:** Definição das instruções do projeto, reestruturação visual (Material 3 + Apple) e publicação inicial do novo site em `www.campertwins.pt` (Netlify + PWA).
 - **2026-12-21:** Upgrade da Netlify para plano Personal; teste e reversão de paleta de cores; último deploy direto na Netlify (`6b288563b500333f7dc94350`).
 - **2026-12-27:** Recuperação completa dos 68 ficheiros de produção, criação do repositório `DelcioCorreia/campertwins` e ativação do GitHub Pages.
-- **2026-12-28:** Criação da zona DNS na Cloudflare, alteração dos nameservers em `dominios.pt`, criação do projeto Supabase `campertwins` (`eu-west-3`) e ligação do login + formulário de contacto à Supabase.
+- **2026-12-28:** Migração completa para **Cloudflare (DNS + HTTPS Full) → GitHub Pages**, criação do projeto Supabase `campertwins` (`eu-west-3`), ativação do login com Google (projeto Google Cloud `campertwins-pt`) e do formulário de contacto na Supabase, e eliminação definitiva do projeto na Netlify.
