@@ -117,12 +117,45 @@
     apply();
   }
 
-  // Formulário de contacto: na pré-visualização não envia
+  // Formulário de contacto: envia para a tabela public.contactos na Supabase
   const form = document.querySelector('form[name=contacto]');
-  if (form && !/campertwins\.(pt|netlify\.app)$/.test(location.hostname)) {
-    form.addEventListener('submit', e => {
+  if (form) {
+    form.addEventListener('submit', async e => {
       e.preventDefault();
-      document.querySelector('.preview-note').classList.remove('hidden');
+      const note = form.querySelector('.preview-note');
+      const showNote = txt => { if (note) { note.textContent = txt; note.classList.remove('hidden'); } };
+      const bot = form.querySelector('[name="bot-field"]');
+      if (bot && bot.value.trim()) { location.href = (window.CT_PRE || '') + 'obrigado.html'; return; }
+      const cfg = window.CT_CONFIG || {};
+      if (!cfg.supabaseUrl || !cfg.supabaseAnonKey) {
+        return showNote('O formulário ainda não está configurado. Tenta mais tarde ou envia-nos mensagem nas redes.');
+      }
+      const btn = form.querySelector('button[type="submit"]');
+      if (btn) btn.disabled = true;
+      showNote('A enviar mensagem…');
+      try {
+        const res = await fetch(cfg.supabaseUrl + '/rest/v1/contactos', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': cfg.supabaseAnonKey,
+            'Authorization': 'Bearer ' + cfg.supabaseAnonKey,
+            'Prefer': 'return=minimal'
+          },
+          body: JSON.stringify({
+            nome: form.querySelector('#c-nome').value.trim(),
+            email: form.querySelector('#c-email').value.trim(),
+            assunto: form.querySelector('#c-assunto').value.trim(),
+            mensagem: form.querySelector('#c-msg').value.trim(),
+            consentimento: form.querySelector('#c-ok').checked
+          })
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        location.href = (window.CT_PRE || '') + 'obrigado.html';
+      } catch (err) {
+        if (btn) btn.disabled = false;
+        showNote('Não foi possível enviar a mensagem agora. Tenta outra vez ou contacta-nos nas redes sociais.');
+      }
     });
   }
 }
