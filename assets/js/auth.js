@@ -26,8 +26,10 @@
   }
 
   const back = location.origin + location.pathname;
-  for (const p of ['google', 'facebook']) {
-    $('btn-' + p).addEventListener('click', async () => {
+  for (const p of ['google']) {
+    const btn = $('btn-' + p);
+    if (!btn) continue;
+    btn.addEventListener('click', async () => {
       if (!sb) return msg('O login ainda não está ativo nesta pré-visualização.');
       const { error } = await sb.auth.signInWithOAuth({ provider: p, options: { redirectTo: back } });
       if (error) msg(tooMany(error) || 'Não foi possível entrar. Tenta outra vez.');

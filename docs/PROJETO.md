@@ -68,8 +68,8 @@ Coordenar, estruturar e alimentar todo o ecossistema **CamperTwins**:
   - `assets/js/config.js` ligado com URL e chave pública (`sb_publishable_...`).
   - Tabela `public.contactos` criada com RLS (apenas `INSERT` público validado; `SELECT`/`UPDATE`/`DELETE` bloqueados a `anon` e `authenticated`).
 - **Pendências conhecidas:**
-  1. **Auth OAuth (Google e Facebook) na Supabase:** Login por email + palavra-passe já funciona; para ativar os botões *Continuar com Google* e *Continuar com Facebook*, configurar Client ID / Secret em **Authentication → Providers** no painel da Supabase e adicionar `https://www.campertwins.pt/trabalhar-na-estrada/` às Redirect URLs.
-  2. **Desligar Netlify:** Assim que a Cloudflare ativar `campertwins.pt` e o GitHub Pages emitir o certificado HTTPS, remover o site na Netlify.
+  1. **Auth OAuth (Google) na Supabase:** Login por email + palavra-passe já funciona; decidiu-se manter apenas **Google** (+ email/password), sem Facebook/Apple/Instagram. Falta configurar o Client ID/Secret do projeto Google Cloud `campertwins-pt` em **Authentication → Providers → Google** na Supabase e adicionar `https://www.campertwins.pt/trabalhar-na-estrada/` às Redirect URLs.
+  2. **Desligar Netlify:** Assim que o GitHub Pages emitir o certificado HTTPS, ativar `Enforce HTTPS` e remover o site na Netlify.
 
 ---
 
