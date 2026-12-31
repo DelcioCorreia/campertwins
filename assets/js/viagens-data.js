@@ -23,7 +23,7 @@ window.CT_VIAGENS = [
     summary: 'Saímos de casa com destino a Sevilha para uns dias de passeio sem pressas, com paragem em Mérida no regresso a Óbidos.',
     story: [
       'Saímos de casa com destino a Sevilha sem grandes planos, só com vontade de passear e aproveitar uns dias fora. Apanhámos tempo fresco, de casacos quentes e gorro na cabeça, mas isso não nos tirou a vontade de andar a pé por todo o lado e descobrir a cidade ao nosso ritmo.',
-      'A Praça de Espanha foi logo daqueles sítios onde ficámos parados a olhar, a passear pelos arcos, pelas escadarias e pelas pontes de azulejos sobre o canal. Logo ali ao lado, no Parque de María Luisa, fartámo-nos de rir a pedalar num carrinho de pedais pelos jardins e a ver as pombas brancas à nossa volta.',
+      'A Praça de Espanha foi logo daqueles sítios onde ficámos parados a olhar, a passear pelos arcos, pelas escadarias e pelas pontes de azulejos sobre o canal. Logo ali ao lado, no Parque de María Luisa, fartámo-nos de rir a pedalar num carrinho de pedais pelos jardins.',
       'Passámos também pela Catedral e pela Giralda, entre laranjeiras e carruagens de cavalos, e andámos sem pressas pelas ruelas do centro histórico. Entre lojas típicas, ainda houve tempo para experimentar um chapéu vermelho e pegar numa guitarrinha espanhola só para a brincadeira.',
       'No regresso para casa fizemos ainda uma paragem em Mérida. Caminhámos junto à Ponte Romana sobre o rio Guadiana e entrámos no Anfiteatro Romano, a explorar a arena e as galerias de pedra antes de seguir viagem de volta a Óbidos, cansados de tanto andar mas felizes por mais um grande passeio.'
     ],
@@ -64,9 +64,9 @@ window.CT_VIAGENS = [
         caption: 'Sevilha · A rir no Parque de María Luisa enquanto pedalávamos pelo parque.'
       },
       {
-        src: '../assets/img/viagens/sevilha-merida/06-sevilha-pombas-parque-maria-luisa.webp',
-        alt: 'A Miriam rodeada de pombas brancas no Parque de María Luisa',
-        caption: 'Sevilha · Entre pombas brancas nos jardins do Parque de María Luisa.'
+        src: '../assets/img/viagens/sevilha-merida/06-sevilha-carruagem-cavalo-branco.webp',
+        alt: 'Cavalo branco e carruagem tradicional na Plaza del Triunfo junto à Catedral de Sevilha',
+        caption: 'Sevilha · Cavalo branco e carruagem tradicional junto à Catedral.'
       },
       {
         src: '../assets/img/viagens/sevilha-merida/07-sevilha-catedral-giralda.webp',
