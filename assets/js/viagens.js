@@ -22,21 +22,108 @@
         : (trips.length === 1 ? '1 viagem no mapa' : `${trips.length} viagens no mapa`);
     }
 
-    // 1. Renderizar cartões sincronizados com o mapa
+    const tcControls = document.getElementById('trips-controls');
+    const tcPrev = document.getElementById('tc-prev');
+    const tcNext = document.getElementById('tc-next');
+    const tcDots = document.getElementById('trips-dots');
+    const tcStatus = document.getElementById('trips-status');
+    let tcIdx = 0;
+    let tcSettledIdx = 0;
+    let tcPendingIdx = null;
+    let tcRaf = 0;
+
+    const tcGetSlides = () => Array.from(listEl.querySelectorAll('.trip-card'));
+
+    const tcNearestIdx = () => {
+      const slides = tcGetSlides();
+      if (!slides.length) return 0;
+      const trackRect = listEl.getBoundingClientRect();
+      const useCenter = innerWidth < 600;
+      const ref = useCenter ? trackRect.left + trackRect.width / 2 : trackRect.left + 8;
+      let best = 0;
+      let bestDist = Infinity;
+      slides.forEach((el, i) => {
+        const r = el.getBoundingClientRect();
+        const pt = useCenter ? r.left + r.width / 2 : r.left;
+        const d = Math.abs(pt - ref);
+        if (d < bestDist) {
+          bestDist = d;
+          best = i;
+        }
+      });
+      return best;
+    };
+
+    const tcUpdateDots = idx => {
+      if (!tcDots) return;
+      tcDots.querySelectorAll('.tc-dot').forEach((d, i) => {
+        if (i === idx) d.setAttribute('aria-current', 'true');
+        else d.removeAttribute('aria-current');
+      });
+    };
+
+    const tcScrollTo = (idx, announce = false) => {
+      const slides = tcGetSlides();
+      if (!slides.length) return;
+      const total = slides.length;
+      const target = (idx + total) % total;
+      const el = slides[target];
+      const useCenter = innerWidth < 600;
+      const left = useCenter
+        ? el.offsetLeft - (listEl.clientWidth - el.offsetWidth) / 2
+        : el.offsetLeft - 2;
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      tcPendingIdx = target;
+      tcIdx = target;
+      tcUpdateDots(target);
+      listEl.scrollTo({
+        left: Math.max(0, left),
+        behavior: reduced ? 'instant' : 'smooth'
+      });
+      if (reduced && announce && tcStatus && trips[target]) {
+        tcSettledIdx = target;
+        tcPendingIdx = null;
+        tcStatus.textContent = `Viagem ${target + 1} de ${total}: ${trips[target].title}`;
+      }
+    };
+
+    const tcOnSettle = () => {
+      const idx = tcPendingIdx !== null ? tcPendingIdx : tcNearestIdx();
+      tcPendingIdx = null;
+      tcIdx = idx;
+      tcUpdateDots(idx);
+      if (idx !== tcSettledIdx) {
+        tcSettledIdx = idx;
+        if (tcStatus && trips[idx]) {
+          tcStatus.textContent = `Viagem ${idx + 1} de ${trips.length}: ${trips[idx].title}`;
+        }
+      }
+    };
+
+    // 1. Renderizar cartões no carrossel sincronizados com o mapa
     const renderCards = () => {
       listEl.innerHTML = '';
+      if (tcDots) tcDots.innerHTML = '';
       if (!trips.length) {
-        listEl.innerHTML = '<div class="box" style="grid-column:1/-1"><p class="muted" style="margin:0">Estamos a adicionar ao mapa as viagens que mais nos marcaram, com histórias reais e fotografias. Volta em breve.</p></div>';
+        if (tcControls) tcControls.hidden = true;
+        if (tcDots) tcDots.hidden = true;
+        listEl.innerHTML = '<div class="box" style="flex:1"><p class="muted" style="margin:0">Estamos a adicionar ao mapa as viagens que mais nos marcaram, com histórias reais e fotografias. Volta em breve.</p></div>';
         return;
       }
-      for (const trip of trips) {
+
+      const multi = trips.length > 1;
+      if (tcControls) tcControls.hidden = !multi;
+      if (tcDots) tcDots.hidden = !multi;
+
+      trips.forEach((trip, idx) => {
         const img = trip.images[0];
         const hasRoute = Array.isArray(trip.route) && trip.route.length > 1;
         const card = document.createElement('article');
         card.className = 'card trip-card';
         card.tabIndex = 0;
-        card.setAttribute('role', 'button');
-        card.setAttribute('aria-label', `Abrir história e fotos de ${trip.title}`);
+        card.setAttribute('role', 'group');
+        card.setAttribute('aria-roledescription', 'diapositivo');
+        card.setAttribute('aria-label', `${idx + 1} de ${trips.length}: ${trip.title}. Abrir história e fotos`);
         card.innerHTML = `
           <div class="ph">
             <img src="${img.src}" alt="${img.alt}" loading="lazy" decoding="async" width="1400" height="875">
@@ -58,8 +145,56 @@
           }
         });
         listEl.appendChild(card);
-      }
+
+        if (multi && tcDots) {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'tc-dot';
+          dot.setAttribute('aria-label', `Ir para ${trip.title}`);
+          dot.addEventListener('click', () => tcScrollTo(idx, true));
+          tcDots.appendChild(dot);
+        }
+      });
+
+      tcIdx = 0;
+      tcSettledIdx = 0;
+      tcUpdateDots(0);
     };
+
+    if (tcPrev) {
+      tcPrev.addEventListener('click', () => {
+        const base = tcPendingIdx !== null ? tcPendingIdx : tcNearestIdx();
+        tcScrollTo(base - 1, true);
+      });
+    }
+    if (tcNext) {
+      tcNext.addEventListener('click', () => {
+        const base = tcPendingIdx !== null ? tcPendingIdx : tcNearestIdx();
+        tcScrollTo(base + 1, true);
+      });
+    }
+
+    listEl.addEventListener('scroll', () => {
+      if (tcPendingIdx !== null || tcRaf) return;
+      tcRaf = requestAnimationFrame(() => {
+        tcRaf = 0;
+        const idx = tcNearestIdx();
+        if (idx !== tcIdx) {
+          tcIdx = idx;
+          tcUpdateDots(idx);
+        }
+      });
+    }, { passive: true });
+
+    if ('onscrollend' in window) {
+      listEl.addEventListener('scrollend', tcOnSettle, { passive: true });
+    } else {
+      let tcSettleTimer;
+      listEl.addEventListener('scroll', () => {
+        clearTimeout(tcSettleTimer);
+        tcSettleTimer = setTimeout(tcOnSettle, 120);
+      }, { passive: true });
+    }
 
     // 2. Inicializar mapa Leaflet (destinos pontuais + rotas multi-cidade/multi-país)
     const initMap = () => {

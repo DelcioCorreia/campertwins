@@ -15,7 +15,7 @@
 <style>@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/inter-latin.woff2?v=1795f650) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 <link rel="stylesheet" href="../assets/css/site.css?v=20261231">
 <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css?v=194">
-<link rel="stylesheet" href="../assets/css/viagens.css?v=20261231-8">
+<link rel="stylesheet" href="../assets/css/viagens.css?v=20261231-9">
 </head><body>
 
 <header class="bar"><button class="icon-btn menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -26,7 +26,7 @@
 <main><div class="wrap">
 <section class="page-title">
   <h1>Viagens que nos marcaram</h1>
-  <p>Explora o mapa das viagens que guardamos no coração. Toca em qualquer destino no mapa ou na lista abaixo para abrir a história e as fotografias dessa viagem.</p>
+  <p>Explora o mapa das viagens que guardamos no coração. Toca em qualquer destino no mapa ou desliza as viagens abaixo para abrir a história e as fotografias.</p>
 </section>
 
 <div class="trips-bar">
@@ -43,8 +43,18 @@
   </div>
 </section>
 
-<section class="sec">
-  <div class="grid" id="trips-grid"></div>
+<section class="sec trips-carousel" aria-roledescription="carrossel" aria-label="Carrossel de viagens que nos marcaram">
+  <div class="tc-controls" id="trips-controls" hidden>
+    <button type="button" class="tc-btn" id="tc-prev" aria-label="Viagem anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button type="button" class="tc-btn" id="tc-next" aria-label="Viagem seguinte">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+  <div class="tc-track" id="trips-grid" tabindex="0" role="group" aria-label="Viagens"></div>
+  <p class="tc-sr" id="trips-status" role="status" aria-live="polite"></p>
+  <nav class="tc-dots" id="trips-dots" aria-label="Escolher viagem" hidden></nav>
 </section>
 
 </div></main>
@@ -97,5 +107,5 @@
 <script src="../assets/js/site.js?v=1f869341" defer></script>
 <script src="../assets/vendor/leaflet/leaflet.js?v=194" defer></script>
 <script src="../assets/js/viagens-data.js?v=20261231-11" defer></script>
-<script src="../assets/js/viagens.js?v=20261231-5" defer></script>
+<script src="../assets/js/viagens.js?v=20261231-6" defer></script>
 </body></html>

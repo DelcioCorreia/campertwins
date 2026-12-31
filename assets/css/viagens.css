@@ -26,8 +26,34 @@
 .ct-home-pin{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;background:#1d1d1f;color:#fff;font:600 11.5px/1 "Inter",-apple-system,BlinkMacSystemFont,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.22);white-space:nowrap;transform:translate(-50%,-50%)}
 .ct-home-pin svg{width:13px;height:13px;flex-shrink:0}
 
-/* Cartões de viagem clicáveis */
-.trip-card{cursor:pointer;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+/* Carrossel horizontal de viagens abaixo do mapa */
+.trips-carousel{position:relative}
+.tc-controls{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin:0 0 12px}
+.tc-controls[hidden]{display:none}
+.tc-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.05);touch-action:manipulation;transition:background-color .15s ease,transform .15s ease}
+.tc-btn:hover{background:var(--card-2)}
+.tc-btn:active{transform:scale(.95)}
+.tc-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tc-btn svg{width:18px;height:18px}
+
+.tc-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:manipulation;padding:4px 2px 10px}
+.tc-track::-webkit-scrollbar{display:none}
+.tc-track:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:var(--r-l)}
+@media(prefers-reduced-motion:no-preference){.tc-track{scroll-behavior:smooth}}
+
+.tc-dots{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;margin-top:8px}
+.tc-dots[hidden]{display:none}
+.tc-dot{width:24px;height:24px;padding:8px 4px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;touch-action:manipulation}
+.tc-dot::before{content:"";display:block;width:8px;height:8px;border-radius:999px;background:#cbd5e1;transition:width .2s ease,background-color .2s ease}
+.tc-dot[aria-current="true"]{width:32px}
+.tc-dot[aria-current="true"]::before{width:22px;background:#0071e3}
+.tc-dot:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:999px}
+.tc-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Cartões de viagem clicáveis no carrossel */
+.trip-card{flex:0 0 85%;scroll-snap-align:center;scroll-snap-stop:always;cursor:pointer;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+@media(min-width:600px){.trip-card{flex:0 0 calc((100% - 16px) / 2);scroll-snap-align:start}}
+@media(min-width:960px){.trip-card{flex:0 0 calc((100% - 32px) / 3);scroll-snap-align:start}}
 .trip-card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.07)}
 .trip-card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .trip-card .bd{display:flex;flex-direction:column;flex:1}
