@@ -429,5 +429,211 @@ window.CT_VIAGENS = [
         caption: 'Sevilha · A Giralda iluminada a dourado a despedir-se de nós.'
       }
     ]
+  },
+  {
+    id: 'de-obidos-ate-a-bretanha',
+    title: 'De Óbidos até à Bretanha',
+    country: 'Portugal · Espanha · França',
+    coords: [48.6361, -1.5115],
+    route: [
+      [39.3606, -9.1567],
+      [40.9701, -5.6635],
+      [42.3440, -3.6969],
+      [43.3183, -1.9812],
+      [43.4832, -1.5586],
+      [43.4929, -1.4748],
+      [44.8378, -0.5792],
+      [46.1603, -1.1511],
+      [47.2184, -1.5536],
+      [48.1173, -1.6778],
+      [48.1232, -1.2116],
+      [48.3526, -1.2007],
+      [48.6869, -1.3621],
+      [48.6361, -1.5115],
+      [48.6493, -2.0257],
+      [48.4557, -2.0496],
+      [48.3904, -4.4861],
+      [47.9975, -4.0979],
+      [47.6582, -2.7608],
+      [41.9794, 2.8214],
+      [41.6999, 2.8457],
+      [41.3874, 2.1686],
+      [41.1189, 1.2445],
+      [41.6488, -0.8891],
+      [39.4699, -0.3763],
+      [38.8408, 0.1057],
+      [38.5411, -0.1225],
+      [37.9922, -1.1307],
+      [39.8628, -4.0273],
+      [40.0305, -6.0884],
+      [39.4753, -6.3724],
+      [38.5714, -7.9135],
+      [39.3606, -9.1567]
+    ],
+    stops: [
+      'Óbidos',
+      'Salamanca',
+      'Burgos',
+      'San Sebastián',
+      'Biarritz',
+      'Baiona',
+      'Bordéus',
+      'La Rochelle',
+      'Nantes',
+      'Rennes',
+      'Vitré',
+      'Fougères',
+      'Avranches',
+      'Monte Saint-Michel',
+      'Saint-Malo',
+      'Dinan',
+      'Brest',
+      'Quimper',
+      'Vannes',
+      'Girona',
+      'Lloret de Mar',
+      'Barcelona',
+      'Tarragona',
+      'Saragoça',
+      'Valência',
+      'Dénia',
+      'Benidorm',
+      'Múrcia',
+      'Toledo',
+      'Plasencia',
+      'Cáceres',
+      'Évora',
+      'Óbidos'
+    ],
+    summary: 'Uma grande volta em família por Portugal, Espanha e França: subimos até à Bretanha e ao Monte Saint-Michel e regressámos pelo Mediterrâneo até casa.',
+    story: [
+      'Saímos de casa de autocaravana rumo a norte com uma grande aventura pela frente: subir por Espanha até à Bretanha e voltar pelo Mediterrâneo. Atravessámos a fronteira para Salamanca e Burgos, onde o Ravi e a Ariana estrearam os parques pelo caminho e passearam connosco pelo Arco de Santa María e pela Catedral, sempre cheios de energia.',
+      'Seguimos depois pela costa basca por San Sebastián, Biarritz e Baiona, entre almoços debaixo do toldo da autocaravana, passeios de bicicleta ao pôr do sol junto à praia e ruas cheias de cor. Subimos por Bordéus, La Rochelle e Nantes até entrarmos na Bretanha por Rennes, onde a paisagem começou a parecer saída de um livro de histórias.',
+      'Vitré e Fougères deixaram-nos de boca aberta com os seus castelos enormes e casas medievais, antes de chegarmos a Avranches e ao momento mais esperado da viagem: ver o Monte Saint-Michel erguer-se no meio da baía ao amanhecer e subir pelas ruelas até à abadia. Continuámos depois pelas muralhas de Saint-Malo, pelas ruas antigas de Dinan e pelo seu viaduto iluminado à noite, seguindo ainda por Brest, Quimper e Vannes.',
+      'Na volta para casa trocámos o norte pelo calor do Mediterrâneo, descendo por Girona, Lloret de Mar, Barcelona, Tarragona, Saragoça, Valência, Dénia, Benidorm e Múrcia, com muitos mergulhos na piscina e no mar para os miúdos. Fechámos a volta pelo interior por Toledo, Plasencia, Cáceres e Évora até chegar de novo a Óbidos, de coração cheio depois de milhares de quilómetros os quatro juntos.'
+    ],
+    placesTitle: 'Zonas e locais a visitar de Óbidos até à Bretanha',
+    places: [
+      'Salamanca e Burgos · Arco de Santa María, Catedral de Burgos e centro histórico',
+      'San Sebastián, Biarritz e Baiona · Praias bascas, Catedral e ruas típicas de Bayonne',
+      'La Rochelle, Nantes e Rennes · Torres do porto de La Rochelle e praças históricas',
+      'Vitré e Fougères · Castelos medievais e casas tradicionais bretãs',
+      'Monte Saint-Michel, Saint-Malo e Dinan · A baía ao amanhecer, muralhas corsárias e viaduto de Dinan',
+      'Brest, Quimper e Vannes · Costa atlântica, muralhas e jardins da Bretanha',
+      'Costa Mediterrânica e regresso · De Girona e Barcelona até Valência, Toledo, Cáceres e Évora'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/bretanha/01-monte-saint-michel-drone.webp',
+        thumb: '../assets/img/viagens/bretanha/01-monte-saint-michel-drone-480.webp',
+        alt: 'Vista aérea de drone do Monte Saint-Michel ao amanhecer',
+        caption: 'Monte Saint-Michel · A vista mágica da baía ao amanhecer.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/02-entrada-espanha-hymer.webp',
+        alt: 'Entrada em Espanha na autoestrada e os gémeos a brincar na cama da autocaravana',
+        caption: 'A caminho · Fronteira para Espanha e o Ravi e a Ariana já instalados na nossa casa sobre rodas.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/03-burgos-arco-catedral.webp',
+        alt: 'Arco de Santa María em Burgos e os gémeos nas escadas da Catedral com t-shirts CamperTwins',
+        caption: 'Burgos · Arco de Santa María e o Ravi e a Ariana a aprovar a Catedral com as t-shirts CamperTwins.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/04-burgos-claustro-parque.webp',
+        alt: 'Claustro gótico da Catedral de Burgos e os gémeos no baloiço do parque',
+        caption: 'Burgos · Entre o claustro da Catedral e a pausa obrigatória no parque.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/05-costa-basca-almoco-bikes.webp',
+        alt: 'Almoço em família debaixo do toldo e os gémeos de bicicleta junto à praia ao pôr do sol',
+        caption: 'Costa Basca · Almoço à sombra do toldo e bicicletas ao pôr do sol junto ao mar.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/06-baiona-catedral-ruas.webp',
+        alt: 'Catedral de Bayonne e rua pedonal animada no centro histórico',
+        caption: 'Baiona (Bayonne) · A Catedral gótica e as ruas coloridas do País Basco francês.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/07-la-rochelle-torre.webp',
+        alt: 'Tour de la Lanterne junto à muralha em La Rochelle',
+        caption: 'La Rochelle · Passeio junto às muralhas e à antiga torre do porto.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/08-rennes-praca.webp',
+        alt: 'Place de la Mairie em Rennes ao cair da tarde',
+        caption: 'Rennes · Final de tarde tranquilo na praça do centro histórico.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/09-vitre-castelo-drone.webp',
+        alt: 'Vista aérea de drone do Castelo de Vitré na Bretanha',
+        caption: 'Vitré · O Castelo medieval de Vitré visto lá de cima.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/10-vitre-casas-medievais.webp',
+        alt: 'Casa medieval enxaimel Au Vieux Vitré e telhados históricos de Vitré',
+        caption: 'Vitré · Casas de madeira centenárias e telhados de ardósia.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/11-fougeres-castelo-drone.webp',
+        alt: 'Vista aérea de drone da fortaleza medieval de Fougères',
+        caption: 'Fougères · Uma das maiores fortalezas medievais da Europa vista de drone.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/12-fougeres-muralhas.webp',
+        alt: 'Muralhas e torres do Castelo de Fougères junto ao fosso de água',
+        caption: 'Fougères · De perto, as torres e o fosso impressionam ainda mais.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/13-monte-saint-michel-passadico.webp',
+        alt: 'Caminhada pelo passadiço sobre a água em direção ao Monte Saint-Michel',
+        caption: 'Monte Saint-Michel · A caminhar pelo passadiço com a abadia cada vez mais perto.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/14-monte-saint-michel-ruelas-abadia.webp',
+        alt: 'Ruela medieval e escadaria de subida à Abadia do Monte Saint-Michel',
+        caption: 'Monte Saint-Michel · Pelas ruelas de pedra até ao topo da abadia.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/15-monte-saint-michel-interior.webp',
+        alt: 'Salão gótico abobadado no interior da Abadia do Monte Saint-Michel',
+        caption: 'Monte Saint-Michel · As colunas e abóbadas impressionantes lá dentro.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/16-saint-malo-muralhas.webp',
+        alt: 'Muralhas de pedra da cidade corsária de Saint-Malo',
+        caption: 'Saint-Malo · As muralhas históricas da cidade corsária junto ao mar.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/17-dinan-casas-abraco.webp',
+        alt: 'Casas medievais de Dinan e o Ravi a abraçar a Ariana numa ruela de pedra',
+        caption: 'Dinan · Casas medievais e um abraço apertado entre irmãos.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/18-dinan-viaduto-noite-drone.webp',
+        alt: 'Vista aérea noturna do viaduto iluminado e porto de Dinan',
+        caption: 'Dinan à noite · O viaduto iluminado e o porto vistos de drone.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/19-vannes-muralhas.webp',
+        alt: 'Jardins e muralhas medievais de Vannes na Bretanha',
+        caption: 'Vannes · Os jardins floridos junto às muralhas da cidade antiga.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/20-mediterraneo-praia.webp',
+        alt: 'Praia soalheira na costa mediterrânica espanhola no regresso',
+        caption: 'Regresso pelo Mediterrâneo · Sol, mar azul e tempo de abrandar.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/21-regresso-piscina-mar.webp',
+        alt: 'Saltos para a piscina e a Ariana a correr na água do mar',
+        caption: 'Regresso · Dias cheios de mergulhos na piscina e no mar.'
+      },
+      {
+        src: '../assets/img/viagens/bretanha/22-familia-mesa-regresso.webp',
+        alt: 'O Délcio, a Miriam, o Ravi e a Ariana a sorrir juntos à mesa à noite',
+        caption: 'Os quatro · Sorrisos de coração cheio depois de milhares de quilómetros juntos.'
+      }
+    ]
   }
 ];
