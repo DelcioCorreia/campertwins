@@ -225,7 +225,7 @@
       if (home) {
         const homeIcon = L.divIcon({
           className: 'ct-pin-wrap',
-          html: `<div class="ct-home-pin" title="${home.title} — ${home.subtitle}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>${home.title}</span></div>`,
+          html: `<div class="ct-home-pin" title="${home.title} · ${home.subtitle}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>${home.title}</span></div>`,
           iconSize: [0, 0],
           iconAnchor: [0, 0]
         });

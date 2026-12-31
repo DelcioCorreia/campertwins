@@ -319,11 +319,11 @@ window.CT_VIAGENS = [
     ],
     placesTitle: 'Zonas e locais a visitar no Sul de Espanha',
     places: [
-      'Cádis e Roche · Centro histórico de Cádis e Calas de Roche',
+      'Tavira, Cádis e Roche · Centro histórico de Cádis, Calas de Roche, Conil de la Frontera e Tarifa',
       'Estepona e Marbella · Casco Antiguo, ruas floridas e passeio marítimo',
       'Málaga · Muelle Uno, Castelo de Gibralfaro, Calle Larios e La Malagueta',
       'Nerja, Maro e Salobreña · Balcón de Europa, falésias de Maro e castelo de Salobreña',
-      'Cabo de Gata e Águilas · Praias selvagens, falésias vulcânicas e calas tranquilas',
+      'Almería, Cabo de Gata, Mojácar e Águilas · Praias selvagens, falésias vulcânicas e calas tranquilas',
       'Granada e Sevilha · Regresso pelo interior com paragem à noite no centro histórico'
     ],
     images: [
@@ -725,20 +725,20 @@ window.CT_VIAGENS = [
     ],
     summary: 'Volta completa à ilha da Sardenha: de Cagliari e Chia até La Pelosa, Santa Teresa Gallura, Palau, Golfo Aranci e Tortolì.',
     story: [
-      'Saímos de casa com o sonho de dar a volta completa à Sardenha e descobrir a ilha sem pressas. Começámos por Cagliari e descemos logo até Chia e Sant\'Antioco, onde nos rendemos às primeiras praias de areia clara, passadiços de madeira e calas escondidas entre rochas.',
-      'Pelo caminho entrámos no interior por Villacidro e parámos em Su Nuraxi de Barumini, antes de subir pela costa oeste entre torres antigas à beira-mar, o arco natural de S\'Archittu e fins de tarde com um Aperol Spritz a olhar o horizonte. Em Alghero e Fertilia aproveitámos o ritmo descontraído junto ao mar até chegar a Stintino e a La Pelosa, onde a água transparente parece mesmo saída de um postal.',
-      'Seguimos por Porto Torres e Sássari rumo ao norte, até Santa Teresa Gallura e Palau. Ali o granito esculpido pelo vento encontra o mar azul-turquesa em cada curva, e ainda apanhámos um barco para explorar as enseadas de areia branca à volta do arquipélago de La Maddalena.',
-      'A descida pela costa leste levou-nos por Porto Rotondo, Golfo Aranci e Pittulongu, sempre com a silhueta da Ilha de Tavolara no horizonte, seguindo depois por Tortolì e Solanas até fechar o círculo em Cagliari. Pelo meio houve muita comida boa, marinas iluminadas à noite e aquela sensação de liberdade que só uma ilha assim nos dá.'
+      'Chegámos à Sardenha com o sonho de dar a volta completa à ilha e descobri-la sem pressas. Começámos por Cagliari e descemos logo até Chia, Sant\'Antioco e Cala Domestica, onde nos rendemos às primeiras praias de areia clara, passadiços de madeira e calas escondidas entre rochas.',
+      'Pelo caminho entrámos no interior por Villacidro e parámos em Su Nuraxi de Barumini, antes de subir pela costa oeste entre as torres antigas de Tharros, o arco natural de S\'Archittu, Bosa e fins de tarde com um Aperol Spritz a olhar o horizonte. Em Alghero e Fertilia aproveitámos o ritmo descontraído junto ao mar até chegar a Stintino e a La Pelosa, onde a água transparente parece mesmo saída de um postal.',
+      'Seguimos por Porto Torres, Sássari e Castelsardo rumo ao norte, até Capo Testa, Santa Teresa Gallura e Palau. Ali o granito esculpido pelo vento encontra o mar azul-turquesa em cada curva, e ainda apanhámos um barco para explorar as enseadas de areia branca à volta do arquipélago de La Maddalena.',
+      'A descida pela costa leste levou-nos por Porto Cervo, Porto Rotondo, Golfo Aranci, Pittulongu e Olbia, sempre com a silhueta da Ilha de Tavolara no horizonte, seguindo depois por Tortolì, Villasimius e Solanas até fechar o círculo em Cagliari. Pelo meio houve muita comida boa, marinas iluminadas à noite e aquela sensação de liberdade que só uma ilha assim nos dá.'
     ],
     placesTitle: 'Zonas e locais a visitar na Sardenha',
     places: [
-      'Cagliari, Chia e Sant\'Antioco · Centro histórico de Cagliari, praias de Chia e costa sudoeste',
+      'Cagliari, Chia, Sant\'Antioco e Cala Domestica · Centro histórico de Cagliari, praias de Chia e calas do sudoeste',
       'Villacidro e Su Nuraxi de Barumini · Interior montanhoso e o complexo nurágico Património Mundial',
-      'Alghero, Fertilia e costa oeste · Muralhas junto ao mar, torres costeiras e arco de S\'Archittu',
-      'Stintino e La Pelosa · Uma das praias de água mais cristalina de todo o Mediterrâneo',
-      'Santa Teresa Gallura e Palau · Praia de Rena Bianca, Capo Testa e passeio de barco a La Maddalena',
-      'Porto Rotondo, Golfo Aranci e Pittulongu · Enseadas da Costa Esmeralda e vista para a Ilha de Tavolara',
-      'Tortolì e Solanas · Regresso pela costa leste e sul até Cagliari'
+      'Tharros, S\'Archittu, Bosa e Alghero · Torres costeiras, arco natural, vila colorida de Bosa e muralhas de Alghero',
+      'Stintino, La Pelosa e Castelsardo · Água cristalina em La Pelosa e a vila sobranceira ao mar em Castelsardo',
+      'Capo Testa, Santa Teresa Gallura e Palau · Praia de Rena Bianca e passeio de barco a La Maddalena',
+      'Porto Cervo, Porto Rotondo, Golfo Aranci e Pittulongu · Costa Esmeralda e vista para a Ilha de Tavolara',
+      'Olbia, Tortolì, Villasimius e Solanas · Regresso pela costa leste e sul até Cagliari'
     ],
     images: [
       {
@@ -913,11 +913,11 @@ window.CT_VIAGENS = [
     placesTitle: 'Zonas e locais a visitar em Malta',
     places: [
       'Marsaxlokk e Marsaskala · Porto piscatório dos barcos tradicionais luzzu e passeio junto ao mar',
-      'Valeta e St. Julian\'s · Republic Street, varandas maltesas, muralhas e baía ao entardecer',
+      'Valeta, Sliema, St. Julian\'s e Mosta · Republic Street, varandas maltesas, baía ao entardecer e Rotunda de Mosta',
       'Mellieħa e Popeye Village · Mellieħa Bay, aldeia de madeira e passeio de barco em Anchor Bay',
-      'Blue Lagoon e Gozo (Għawdex) · Águas cristalinas de Comino, Għajnsielem, Nadur e Ramla Bay',
-      'Mdina · Ruelas medievais da Cidade Silenciosa e miradouro panorâmico sobre a ilha',
-      'Il-Manikata, Żebbuġ, Siġġiewi e Qrendi · Aldeias tradicionais e costa sul de Malta'
+      'Blue Lagoon e Gozo (Għawdex) · Águas cristalinas de Comino, Ramla Bay e Dwejra (Janela Azul)',
+      'Mdina e Rabat · Ruelas medievais da Cidade Silenciosa e miradouro panorâmico sobre a ilha',
+      'Il-Manikata, Żebbuġ, Siġġiewi, Blue Grotto e Qrendi · Aldeias tradicionais e grutas marinhas da costa sul'
     ],
     images: [
       {
