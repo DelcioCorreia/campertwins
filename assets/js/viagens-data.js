@@ -639,10 +639,9 @@ window.CT_VIAGENS = [
   {
     id: 'sardenha-volta-a-ilha',
     title: 'Sardenha: Volta à ilha',
-    country: 'Portugal · Itália',
+    country: 'Itália',
     coords: [40.25, 9.10],
     route: [
-      [39.3606, -9.1567],
       [39.2238, 9.1217],
       [38.8981, 8.8856],
       [39.0665, 8.4547],
@@ -661,11 +660,9 @@ window.CT_VIAGENS = [
       [40.9395, 9.5673],
       [39.9277, 9.6562],
       [39.1369, 9.4316],
-      [39.2238, 9.1217],
-      [39.3606, -9.1567]
+      [39.2238, 9.1217]
     ],
     stops: [
-      'Óbidos',
       'Cagliari',
       'Chia',
       'Sant\'Antioco',
@@ -684,10 +681,9 @@ window.CT_VIAGENS = [
       'Pittulongu',
       'Tortolì',
       'Solanas',
-      'Cagliari',
-      'Óbidos'
+      'Cagliari'
     ],
-    summary: 'De Óbidos até à Sardenha para dar a volta completa à ilha: de Cagliari e Chia até La Pelosa, Santa Teresa Gallura, Palau, Golfo Aranci e Tortolì.',
+    summary: 'Volta completa à ilha da Sardenha: de Cagliari e Chia até La Pelosa, Santa Teresa Gallura, Palau, Golfo Aranci e Tortolì.',
     story: [
       'Saímos de casa com o sonho de dar a volta completa à Sardenha e descobrir a ilha sem pressas. Começámos por Cagliari e descemos logo até Chia e Sant\'Antioco, onde nos rendemos às primeiras praias de areia clara, passadiços de madeira e calas escondidas entre rochas.',
       'Pelo caminho entrámos no interior por Villacidro e parámos em Su Nuraxi de Barumini, antes de subir pela costa oeste entre torres antigas à beira-mar, o arco natural de S\'Archittu e fins de tarde com um Aperol Spritz a olhar o horizonte. Em Alghero e Fertilia aproveitámos o ritmo descontraído junto ao mar até chegar a Stintino e a La Pelosa, onde a água transparente parece mesmo saída de um postal.',
