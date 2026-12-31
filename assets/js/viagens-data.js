@@ -955,5 +955,166 @@ window.CT_VIAGENS = [
         caption: 'Mdina · Vista aberta lá de cima sobre metade da ilha.'
       }
     ]
+  },
+  {
+    id: 'menorca',
+    title: 'Menorca',
+    country: 'Espanha',
+    coords: [39.95, 4.05],
+    route: [
+      [39.8885, 4.2658],
+      [39.8396, 4.2943],
+      [39.8260, 4.2747],
+      [39.8240, 4.2300],
+      [39.8529, 4.1674],
+      [39.8693, 4.1558],
+      [39.8712, 4.1325],
+      [39.9341, 4.1404],
+      [39.9016, 4.0725],
+      [39.9144, 4.0419],
+      [39.9467, 4.0499],
+      [39.9343, 3.9722],
+      [39.9830, 4.0112],
+      [39.9369, 3.9329],
+      [39.9277, 3.9032],
+      [39.9261, 3.8902],
+      [39.9242, 3.8414],
+      [39.9227, 3.8245],
+      [39.9690, 3.8351],
+      [40.0011, 3.8414],
+      [39.9977, 3.8124],
+      [40.0085, 3.7959],
+      [40.0504, 3.8229],
+      [40.0537, 3.8825],
+      [40.0487, 3.9794],
+      [40.0548, 4.0415],
+      [40.0889, 4.0922],
+      [40.0558, 4.1319],
+      [40.0044, 4.1981],
+      [39.9154, 4.2869],
+      [39.8885, 4.2658]
+    ],
+    stops: [
+      'Maó',
+      'S\'Algar',
+      'Son Ganxo',
+      'Binibéquer Nou',
+      'Es Canutells',
+      'Binixíquer',
+      'Cala en Porter',
+      'Alaior',
+      'Son Bou',
+      'Sant Tomàs',
+      'Es Migjorn Gran',
+      'Cala Mitjana',
+      'Ferreries',
+      'Cala Macarelleta',
+      'Cala des Talaier',
+      'Platja de Son Saura',
+      'Platja de Son Xoriguer',
+      'Far d\'Artrutx',
+      'Cala Blanca',
+      'Ciutadella',
+      'Cala en Blanes',
+      'Pont d\'en Gil',
+      'Far de Punta Nati',
+      'Cala Morell',
+      'Cala del Pilar',
+      'Cala Pregonda',
+      'Far de Cavalleria',
+      'Fornells',
+      'Cala Pudent',
+      'Sa Mesquida',
+      'Maó'
+    ],
+    summary: 'Volta completa a Menorca de cala em cala e de farol em farol: de Maó e Binibéquer Nou até Cala Mitjana, Macarelleta, Ciutadella, Cala Pregonda e Fornells.',
+    story: [
+      'Começámos a volta a Menorca por Maó e seguimos logo pela costa sul, passando por S\'Algar, Son Ganxo, Binibéquer Nou, Es Canutells, Binixíquer e Cala en Porter. Entre aldeias brancas sossegadas, miradouros sobre o mar e estradas estreitas rodeadas de muros de pedra seca, percebemos logo porque é que esta ilha tem um encanto tão próprio.',
+      'Continuámos por Alaior, Son Bou, Sant Tomàs e Es Migjorn Gran até às calas mais bonitas do sul. Caminhar pelos trilhos de pinheiros até dar de caras com Cala Mitjana, passar por Ferreries e descer a Cala Macarelleta, Cala des Talaier e Platja de Son Saura foi daquelas coisas que ficam gravadas na memória: água azul-turquesa transparente, areia branca e silêncio.',
+      'Seguimos depois por Platja de Son Xoriguer, Far d\'Artrutx e Cala Blanca até Ciutadella, onde adorámos passear à noite junto ao porto e pela praça iluminada. A partir daí a ilha muda completamente de cenário na costa norte, com falésias dramáticas e vento do mar em Cala en Blanes, Pont d\'en Gil e no Far de Punta Nati.',
+      'Descobrimos ainda Cala Morell, com as suas rochas avermelhadas e casas brancas, e seguimos pelas praias selvagens de Cala del Pilar e Cala Pregonda até ao Far de Cavalleria e a Fornells, onde não faltou a tradicional caldereta de lagosta à mesa. Fechámos a volta por Cala Pudent e Sa Mesquida de regresso a Maó, apaixonados pela paz e pelas cores de Menorca.'
+    ],
+    placesTitle: 'Zonas e locais a visitar em Menorca',
+    places: [
+      'Maó, Binibéquer Nou e Cala en Porter · Porto natural de Maó, casas brancas de Binibéquer e falésias do sul',
+      'Cala Mitjana e Cala Macarelleta · Trilhos entre pinheiros e as águas mais azul-turquesa da ilha',
+      'Cala des Talaier e Platja de Son Saura · Enseadas virgens e areia fina no sudoeste',
+      'Ciutadella e Far d\'Artrutx · Centro histórico e porto iluminado à noite',
+      'Pont d\'en Gil, Far de Punta Nati e Cala Morell · Costa norte rochosa e pôr do sol sobre as falésias',
+      'Cala del Pilar, Cala Pregonda, Far de Cavalleria e Fornells · Praias avermelhadas selvagens e caldereta de lagosta'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/menorca/01-cala-mitjana-turquesa.webp',
+        thumb: '../assets/img/viagens/menorca/01-cala-mitjana-turquesa-480.webp',
+        alt: 'Vista elevada sobre a água azul-turquesa de Cala Mitjana rodeada de pinheiros e falésias brancas em Menorca',
+        caption: 'Cala Mitjana · O azul-turquesa que torna Menorca inesquecível.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/02-ciutadella-noite.webp',
+        alt: 'Porto de Ciutadella iluminado à noite e fachada da Câmara Municipal em Plaça des Born',
+        caption: 'Ciutadella à noite · Passeio tranquilo pelo porto e pelo centro iluminado.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/03-cala-talaier.webp',
+        alt: 'Enseada serena de água azul-clara rodeada de pinheiros na costa sul de Menorca',
+        caption: 'Cala des Talaier · Pinheiros quase a tocar na água e calma absoluta.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/04-macarella-miradouro.webp',
+        alt: 'Vista do trilho nas falésias sobre a água azul-turquesa de Cala Macarella e Macarelleta',
+        caption: 'Cala Macarelleta · A vista lá de cima pelo trilho das falésias.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/05-miriam-macarelleta.webp',
+        alt: 'A Miriam a sorrir no miradouro sobre Cala Macarelleta e água cristalina entre rochas',
+        caption: 'Cala Macarelleta · Paragem obrigatória no miradouro antes de descer à areia.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/06-macarelleta-areia.webp',
+        alt: 'Areal branco e mar azul-turquesa transparente em Cala Macarelleta',
+        caption: 'Cala Macarelleta · Areia branca, falésias e água cristalina.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/07-macarelleta-agua.webp',
+        alt: 'Cala Macarelleta vista da areia e transparência da água mesmo dentro do mar',
+        caption: 'Cala Macarelleta · Dentro de água parece uma piscina natural.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/08-costa-sul-baia.webp',
+        alt: 'Vista panorâmica sobre uma baía em meia-lua rodeada de pinhais na costa sul de Menorca',
+        caption: 'Costa sul · Baías em meia-lua cercadas de pinheiros até ao mar.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/09-son-saura.webp',
+        alt: 'Areal extenso e mar azul transparente em Platja de Son Saura',
+        caption: 'Platja de Son Saura · Areia fina e água clara sem multidões.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/10-cala-mitjana-trilho.webp',
+        alt: 'Cala Mitjana espreitada entre os pinheiros do trilho de acesso',
+        caption: 'Cala Mitjana · Aquele momento em que o azul aparece entre os pinheiros.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/11-cala-mitjana-praia.webp',
+        alt: 'Praia de areia clara de Cala Mitjana com falésias e pinheiros ao fundo',
+        caption: 'Cala Mitjana · Tempo para estender a toalha e aproveitar sem pressas.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/12-cala-mitjana-mar.webp',
+        alt: 'Saída da enseada de Cala Mitjana para o mar aberto sob céu azul',
+        caption: 'Cala Mitjana · A enseada a abrir-se para o Mediterrâneo.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/13-cala-morell-norte.webp',
+        alt: 'Casas brancas sobre as falésias avermelhadas da costa norte em Cala Morell',
+        caption: 'Cala Morell · O contraste da costa norte entre a pedra avermelhada e o casario branco.'
+      },
+      {
+        src: '../assets/img/viagens/menorca/14-caldereta-lagosta.webp',
+        alt: 'Prato tradicional de caldereta de lagosta menorquina servido à mesa',
+        caption: 'À mesa · A famosa caldereta de lagosta, um sabor obrigatório em Menorca.'
+      }
+    ]
   }
 ];
