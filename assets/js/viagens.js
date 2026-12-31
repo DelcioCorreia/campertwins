@@ -186,56 +186,124 @@
       });
     };
 
-    // 3. Modal nativo <dialog> (história + galeria + percurso)
+    // 3. Modal nativo <dialog> (carrossel de fotos + história + percurso + locais a visitar)
     const elCountry = dialog.querySelector('#td-country');
     const elTitle = dialog.querySelector('#trip-title');
     const elRouteBox = dialog.querySelector('#td-route-box');
     const elRouteStops = dialog.querySelector('#td-route-stops');
     const elStory = dialog.querySelector('#td-story');
-    const elHighlights = dialog.querySelector('#td-highlights');
-    const elImg = dialog.querySelector('#td-img');
+    const elPlacesBox = dialog.querySelector('#td-places-box');
+    const elPlacesTitle = dialog.querySelector('#td-places-title');
+    const elPlaces = dialog.querySelector('#td-places');
+    const elTrack = dialog.querySelector('#td-track');
+    const elDots = dialog.querySelector('#td-dots');
     const elCaption = dialog.querySelector('#td-caption');
     const elCount = dialog.querySelector('#td-count');
-    const elPrevImg = dialog.querySelector('#td-img-prev');
-    const elNextImg = dialog.querySelector('#td-img-next');
-    const elThumbs = dialog.querySelector('#td-thumbs');
     const elPrevTrip = dialog.querySelector('#td-prev-trip');
     const elNextTrip = dialog.querySelector('#td-next-trip');
     const elFocusMap = dialog.querySelector('#td-focus-map');
     const elBody = dialog.querySelector('.td-body');
 
-    const renderGallery = trip => {
+    let autoTimer = null;
+    const stopAutoPlay = () => {
+      if (autoTimer) {
+        clearInterval(autoTimer);
+        autoTimer = null;
+      }
+    };
+    const startAutoPlay = () => {
+      stopAutoPlay();
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const trip = trips.find(t => t.id === currentTripId);
+      if (!trip || !trip.images || trip.images.length < 2) return;
+      autoTimer = setInterval(() => {
+        if (!dialog.open) { stopAutoPlay(); return; }
+        goToSlide(currentImgIdx + 1, true);
+      }, 3500);
+    };
+
+    const updateCarouselUI = trip => {
       const imgs = trip.images || [];
+      if (!imgs.length) return;
       const cur = imgs[currentImgIdx] || imgs[0];
-      elImg.src = cur.src;
-      elImg.alt = cur.alt || trip.title;
       elCaption.textContent = cur.caption || '';
       elCaption.hidden = !cur.caption;
-
-      const multi = imgs.length > 1;
-      elPrevImg.hidden = !multi;
-      elNextImg.hidden = !multi;
-      elCount.hidden = !multi;
-      elThumbs.hidden = !multi;
-
-      if (multi) {
+      if (imgs.length > 1) {
         elCount.textContent = `${currentImgIdx + 1} / ${imgs.length}`;
-        elThumbs.innerHTML = '';
-        imgs.forEach((im, idx) => {
-          const b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'td-thumb';
-          b.setAttribute('aria-label', `Ver foto ${idx + 1}`);
-          if (idx === currentImgIdx) b.setAttribute('aria-current', 'true');
-          b.innerHTML = `<img src="${im.thumb || im.src}" alt="" width="64" height="46">`;
-          b.addEventListener('click', () => {
-            currentImgIdx = idx;
-            renderGallery(trip);
-          });
-          elThumbs.appendChild(b);
+        elDots.querySelectorAll('.td-dot').forEach((d, i) => {
+          if (i === currentImgIdx) d.setAttribute('aria-current', 'true');
+          else d.removeAttribute('aria-current');
         });
       }
     };
+
+    const goToSlide = (idx, smooth = true) => {
+      const trip = trips.find(t => t.id === currentTripId);
+      if (!trip || !trip.images || !trip.images.length) return;
+      const total = trip.images.length;
+      currentImgIdx = (idx + total) % total;
+      elTrack.scrollTo({
+        left: currentImgIdx * elTrack.clientWidth,
+        behavior: smooth ? 'smooth' : 'instant'
+      });
+      updateCarouselUI(trip);
+    };
+
+    const renderCarousel = trip => {
+      const imgs = trip.images || [];
+      elTrack.innerHTML = '';
+      elDots.innerHTML = '';
+
+      imgs.forEach((im, idx) => {
+        const slide = document.createElement('div');
+        slide.className = 'td-slide';
+        slide.innerHTML = `<img src="${im.src}" alt="${im.alt || trip.title}" loading="${idx === 0 ? 'eager' : 'lazy'}" decoding="async">`;
+        elTrack.appendChild(slide);
+      });
+
+      const multi = imgs.length > 1;
+      elCount.hidden = !multi;
+      elDots.hidden = !multi;
+
+      if (multi) {
+        imgs.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'td-dot';
+          dot.setAttribute('aria-label', `Ver foto ${idx + 1}`);
+          dot.addEventListener('click', () => {
+            goToSlide(idx, true);
+            startAutoPlay();
+          });
+          elDots.appendChild(dot);
+        });
+      }
+
+      elTrack.scrollLeft = 0;
+      currentImgIdx = 0;
+      updateCarouselUI(trip);
+      startAutoPlay();
+    };
+
+    let scrollSyncTimer;
+    elTrack.addEventListener('scroll', () => {
+      clearTimeout(scrollSyncTimer);
+      scrollSyncTimer = setTimeout(() => {
+        const trip = trips.find(t => t.id === currentTripId);
+        if (!trip || !elTrack.clientWidth) return;
+        const idx = Math.round(elTrack.scrollLeft / elTrack.clientWidth);
+        if (idx !== currentImgIdx && idx >= 0 && idx < trip.images.length) {
+          currentImgIdx = idx;
+          updateCarouselUI(trip);
+          startAutoPlay();
+        }
+      }, 60);
+    }, { passive: true });
+
+    elTrack.addEventListener('pointerdown', stopAutoPlay, { passive: true });
+    elTrack.addEventListener('pointerup', startAutoPlay, { passive: true });
+    elTrack.addEventListener('touchstart', stopAutoPlay, { passive: true });
+    elTrack.addEventListener('touchend', startAutoPlay, { passive: true });
 
     const openTrip = (id, pushHash = true) => {
       const trip = trips.find(t => t.id === id);
@@ -255,8 +323,18 @@
       }
 
       elStory.innerHTML = trip.story.map(p => `<p>${p}</p>`).join('');
-      elHighlights.innerHTML = trip.highlights.map(h => `<li>${h}</li>`).join('');
-      renderGallery(trip);
+
+      const listPlaces = trip.places || trip.highlights || [];
+      if (listPlaces.length) {
+        elPlacesBox.hidden = false;
+        elPlacesTitle.textContent = trip.placesTitle || 'Zonas e locais a visitar';
+        elPlaces.innerHTML = listPlaces.map(p => `<li>${p}</li>`).join('');
+      } else {
+        elPlacesBox.hidden = true;
+        elPlaces.innerHTML = '';
+      }
+
+      renderCarousel(trip);
 
       const hasNav = trips.length > 1;
       elPrevTrip.hidden = !hasNav;
@@ -278,20 +356,6 @@
       openTrip(next.id);
     };
 
-    elPrevImg.addEventListener('click', () => {
-      const trip = trips.find(t => t.id === currentTripId);
-      if (!trip || trip.images.length < 2) return;
-      currentImgIdx = (currentImgIdx - 1 + trip.images.length) % trip.images.length;
-      renderGallery(trip);
-    });
-
-    elNextImg.addEventListener('click', () => {
-      const trip = trips.find(t => t.id === currentTripId);
-      if (!trip || trip.images.length < 2) return;
-      currentImgIdx = (currentImgIdx + 1) % trip.images.length;
-      renderGallery(trip);
-    });
-
     elPrevTrip.addEventListener('click', () => stepTrip(-1));
     elNextTrip.addEventListener('click', () => stepTrip(1));
 
@@ -309,6 +373,7 @@
     });
 
     dialog.addEventListener('close', () => {
+      stopAutoPlay();
       dialog.returnValue = '';
       if (location.hash) {
         history.replaceState(null, '', location.pathname + location.search);

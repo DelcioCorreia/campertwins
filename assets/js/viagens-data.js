@@ -27,11 +27,14 @@ window.CT_VIAGENS = [
       'Pelas ruelas estreitas do centro, entre lojas típicas, chapéus vermelhos e guitarras espanholas, fomos guardando aquela leveza única de quem viaja sem pressas e aproveita cada momento a dois.',
       'No regresso a casa ainda fizemos uma paragem obrigatória em Mérida, para passear pela história romana da cidade antes de voltar a Óbidos. Regressámos de carro cheio de boas memórias e com a certeza de que esta tinha sido apenas a primeira de muitas aventuras pela estrada fora.'
     ],
-    highlights: [
-      'A nossa primeira grande viagem de estrada juntos, em 2012, ainda de carro',
-      'Passeio inesquecível na Praça de Espanha e de carrinho de pedais no Parque de María Luisa',
-      'Subida para admirar os telhados de Sevilha e brincadeiras pelas ruelas do centro histórico',
-      'Paragem em Mérida no regresso antes de fechar o circuito de volta a Óbidos'
+    placesTitle: 'Zonas e locais a visitar em Sevilha e Mérida',
+    places: [
+      'Sevilha · Praça de Espanha e Parque de María Luisa',
+      'Sevilha · Catedral de Sevilha e torre da Giralda',
+      'Sevilha · Bairro de Santa Cruz e ruelas do centro histórico',
+      'Sevilha · Real Alcázar e margem do rio Guadalquivir',
+      'Mérida · Teatro Romano e Anfiteatro Romano',
+      'Mérida · Ponte Romana, Templo de Diana e centro histórico'
     ],
     images: [
       {

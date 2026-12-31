@@ -15,7 +15,7 @@
 <style>@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/inter-latin.woff2?v=1795f650) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 <link rel="stylesheet" href="../assets/css/site.css?v=20261231">
 <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css?v=194">
-<link rel="stylesheet" href="../assets/css/viagens.css?v=20261231-3">
+<link rel="stylesheet" href="../assets/css/viagens.css?v=20261231-5">
 </head><body>
 
 <header class="bar"><button class="icon-btn menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -60,16 +60,12 @@
   </div>
 
   <div class="td-body">
-    <div class="td-gallery">
-      <img id="td-img" src="" alt="" width="1400" height="875">
-      <div class="td-gal-nav">
-        <button type="button" class="td-gal-btn" id="td-img-prev" aria-label="Foto anterior" hidden>‹</button>
-        <button type="button" class="td-gal-btn" id="td-img-next" aria-label="Foto seguinte" hidden>›</button>
-      </div>
+    <div class="td-gallery" role="region" aria-roledescription="carrossel" aria-label="Fotografias da viagem">
+      <div class="td-track" id="td-track"></div>
       <span class="td-gal-count" id="td-count" hidden></span>
     </div>
+    <div class="td-dots" id="td-dots" hidden></div>
     <p class="td-caption" id="td-caption"></p>
-    <div class="td-thumbs" id="td-thumbs" hidden></div>
 
     <div class="td-content">
       <h1 id="trip-title"></h1>
@@ -77,9 +73,9 @@
         <div id="td-route-stops"></div>
       </div>
       <div class="td-story" id="td-story"></div>
-      <div class="td-highlights">
-        <h2>O que mais nos marcou</h2>
-        <ul id="td-highlights"></ul>
+      <div class="td-highlights" id="td-places-box">
+        <h2 id="td-places-title">Zonas e locais a visitar</h2>
+        <ul id="td-places"></ul>
       </div>
     </div>
   </div>
@@ -100,6 +96,6 @@
 <script>window.CT_PRE="../";</script>
 <script src="../assets/js/site.js?v=1f869341" defer></script>
 <script src="../assets/vendor/leaflet/leaflet.js?v=194" defer></script>
-<script src="../assets/js/viagens-data.js?v=20261231-3" defer></script>
-<script src="../assets/js/viagens.js?v=20261231-2" defer></script>
+<script src="../assets/js/viagens-data.js?v=20261231-5" defer></script>
+<script src="../assets/js/viagens.js?v=20261231-5" defer></script>
 </body></html>
