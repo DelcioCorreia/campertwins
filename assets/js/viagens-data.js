@@ -1154,5 +1154,138 @@ window.CT_VIAGENS = [
         caption: 'À mesa · A famosa caldereta de lagosta, um sabor obrigatório em Menorca.'
       }
     ]
+  },
+  {
+    id: 'paris-e-disney',
+    title: 'Paris e Disney',
+    country: 'França',
+    coords: [48.8584, 2.2945],
+    route: [
+      [48.8584, 2.2945],
+      [48.8674, 2.7836]
+    ],
+    stops: [
+      'Paris',
+      'Disneyland Paris'
+    ],
+    summary: 'Dias cheios de passos por Paris, de Montmartre e do Louvre até à Torre Eiffel e Notre-Dame, fechando com um dia inteiro de magia na Disneyland Paris.',
+    story: [
+      'Começámos a descobrir Paris pelas escadarias de Montmartre até à Basílica de Sacré-Cœur, com a cidade inteira estendida lá em baixo. Seguimos a pé até ao Moulin Rouge, entrámos pelas passagens cobertas cheias de charme e chegámos ao pátio do Museu do Louvre mesmo a tempo de ver a luz do fim de tarde refletir na Pirâmide, antes de atravessar a Pont des Arts sobre o Sena ao anoitecer.',
+      'No dia seguinte foi tempo de palmilhar os grandes clássicos da cidade: caminhámos pelo Champ de Mars até ficar mesmo debaixo da Torre Eiffel, subimos até ao Arco do Triunfo, atravessámos a Ponte Alexandre III e fizemos uma pausa tranquila junto à Fonte Médici nos Jardins do Luxemburgo.',
+      'Passámos ainda pela Catedral de Notre-Dame, tanto por fora como lá dentro, e deixámos a noite cair entre as fontes iluminadas da Place de la Concorde e a Avenida dos Campos Elísios, com aquela energia única que Paris ganha quando as luzes se acendem.',
+      'Guardámos o último dia para voltar a ser crianças na Disneyland Paris e no Walt Disney Studios. Entrámos pela Main Street com o Castelo da Bela Adormecida lá ao fundo, atravessámos pontes suspensas em Adventureland, perdemos a noção das horas entre Fantasyland e Discoveryland, andámos no carrossel e nos carrinhos de Autopia e ainda assistimos ao espetáculo de acrobacias no Walt Disney Studios, fechando a viagem com um sorriso de orelha a orelha.'
+    ],
+    placesTitle: 'Zonas e locais a visitar em Paris e na Disney',
+    places: [
+      'Montmartre, Sacré-Cœur e Moulin Rouge · Escadarias, vista panorâmica de Paris e passagens cobertas',
+      'Museu do Louvre e Pont des Arts · A Pirâmide ao entardecer e passeio junto ao Rio Sena',
+      'Torre Eiffel, Champ de Mars e Ponte Alexandre III · Os postais clássicos da cidade',
+      'Arco do Triunfo, Place de la Concorde e Campos Elísios · Avenidas icónicas, ainda mais bonitas à noite',
+      'Jardins do Luxemburgo e Catedral de Notre-Dame · Fonte Médici e coração histórico de Paris',
+      'Disneyland Paris e Walt Disney Studios · Main Street, Castelo, Fantasyland, Discoveryland e Tower of Terror'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/paris-disney/01-torre-eiffel-champ-de-mars.webp',
+        thumb: '../assets/img/viagens/paris-disney/01-torre-eiffel-champ-de-mars-480.webp',
+        alt: 'A Torre Eiffel vista desde os jardins do Champ de Mars sob céu azul em Paris',
+        caption: 'Torre Eiffel · O clássico que nunca deixa de impressionar visto do Champ de Mars.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/02-sacre-coeur-montmartre.webp',
+        alt: 'Basílica de Sacré-Cœur no topo da colina de Montmartre em Paris',
+        caption: 'Montmartre · A Basílica de Sacré-Cœur lá no alto da colina.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/03-sacre-coeur-nos-dois.webp',
+        alt: 'O Délcio e a Miriam a sorrir nas escadarias de Montmartre com Sacré-Cœur atrás',
+        caption: 'Montmartre · A subir as escadarias com a basílica atrás de nós.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/04-moulin-rouge.webp',
+        alt: 'O Délcio e a Miriam em frente ao famoso moinho vermelho do Moulin Rouge',
+        caption: 'Moulin Rouge · Paragem obrigatória em frente ao moinho mais famoso de Paris.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/05-passagens-cobertas.webp',
+        alt: 'Galerias e passagens cobertas históricas de Paris com teto de vidro',
+        caption: 'Passagens cobertas · Pequenos recantos cheios de charme fora das avenidas principais.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/06-louvre-piramide.webp',
+        alt: 'Pirâmide de vidro no pátio do Museu do Louvre ao cair da tarde',
+        caption: 'Museu do Louvre · A Pirâmide e o pátio com a luz do fim de tarde.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/07-louvre-nos-dois.webp',
+        alt: 'O Délcio e a Miriam no pátio do Louvre com a Pirâmide de vidro ao fundo',
+        caption: 'Museu do Louvre · Boa disposição no pátio do museu.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/08-pont-des-arts-sena.webp',
+        alt: 'Pont des Arts sobre o Rio Sena ao anoitecer com as luzes acesas',
+        caption: 'Rio Sena · Atravessar a Pont des Arts ao cair da noite.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/09-torre-eiffel-estrutura.webp',
+        alt: 'Vista de baixo para cima da estrutura metálica da Torre Eiffel',
+        caption: 'Torre Eiffel · Vista lá para cima mesmo por baixo da estrutura de ferro.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/10-arco-triunfo-sena.webp',
+        alt: 'Arco do Triunfo e vista da Ponte Alexandre III sobre o Rio Sena com a Torre Eiffel ao fundo',
+        caption: 'Arco do Triunfo e Ponte Alexandre III · A percorrer os grandes ícones de Paris a pé.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/11-jardins-luxemburgo.webp',
+        alt: 'O Délcio e a Miriam junto à Fonte Médici nos Jardins do Luxemburgo',
+        caption: 'Jardins do Luxemburgo · Pausa tranquila junto à Fonte Médici.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/12-notre-dame.webp',
+        alt: 'Fachada e nave interior gótica da Catedral de Notre-Dame de Paris',
+        caption: 'Notre-Dame · A fachada histórica e a grandeza lá dentro.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/13-paris-a-noite.webp',
+        alt: 'Fonte iluminada da Place de la Concorde e Avenida dos Campos Elísios à noite',
+        caption: 'Paris à noite · Place de la Concorde e Campos Elísios iluminados.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/14-disneyland-entrada.webp',
+        alt: 'O Délcio e a Miriam a sorrir à entrada da Disneyland Paris em frente ao Disneyland Hotel',
+        caption: 'Disneyland Paris · Chegada ao parque prontos para um dia inteiro de magia.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/15-disneyland-main-street.webp',
+        alt: 'Main Street USA na Disneyland Paris com o Castelo da Bela Adormecida ao fundo',
+        caption: 'Disneyland Paris · Main Street com o castelo lá ao fundo.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/16-disneyland-adventureland.webp',
+        alt: 'A Miriam na ponte suspensa e o Galeão dos Piratas em Adventureland na Disneyland Paris',
+        caption: 'Disneyland Paris · Pontes suspensas e aventuras de piratas em Adventureland.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/17-disneyland-fantasyland.webp',
+        alt: 'A Miriam a brincar nas cartas e no chapéu do Chapeleiro Louco no labirinto de Alice em Fantasyland',
+        caption: 'Fantasyland · Diversão garantida no labirinto de Alice no País das Maravilhas.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/18-disneyland-castelo-carrossel.webp',
+        alt: 'Vista da varanda do Castelo da Bela Adormecida sobre Fantasyland e a Miriam no carrossel',
+        caption: 'Fantasyland · A vista lá de cima do castelo e uma volta obrigatória no carrossel.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/19-disneyland-autopia.webp',
+        alt: 'O Délcio e a Miriam a conduzir um carro colorido na atração Autopia em Discoveryland',
+        caption: 'Discoveryland · Ao volante no Autopia a rir o caminho todo.'
+      },
+      {
+        src: '../assets/img/viagens/paris-disney/20-walt-disney-studios.webp',
+        alt: 'Hollywood Tower Hotel e o Faísca McQueen no espetáculo de acrobacias do Walt Disney Studios',
+        caption: 'Walt Disney Studios · A Tower of Terror e o Faísca McQueen em ação.'
+      }
+    ]
   }
 ];

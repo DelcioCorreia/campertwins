@@ -1,5 +1,5 @@
 /* CamperTwins service worker (gerado pelo build.py) */
-const VERSION = 'ct-20261231-27';
+const VERSION = 'ct-20261231-28';
 const CORE = ["./", "familia/", "viagens/", "autocaravana/", "onde-comer/", "trabalhar-na-estrada/", "contacto/", "loja/", "privacidade/", "assets/css/site.css?v=20261231", "assets/js/site.js?v=20261228", "assets/js/config.js?v=20261228", "assets/fonts/inter-latin.woff2?v=1795f650", "assets/img/logo.webp?v=7f505e16", "assets/img/favicon.png?v=244dc687", "assets/img/icon-192.png", "offline.html"];
 const HOME = './';
 const OFFLINE = new URL('offline.html', self.registration.scope).href;
