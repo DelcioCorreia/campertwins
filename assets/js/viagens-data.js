@@ -635,5 +635,177 @@ window.CT_VIAGENS = [
         caption: 'Os quatro · Sorrisos de coração cheio depois de milhares de quilómetros juntos.'
       }
     ]
+  },
+  {
+    id: 'sardenha-volta-a-ilha',
+    title: 'Sardenha: Volta à ilha',
+    country: 'Portugal · Itália',
+    coords: [40.25, 9.10],
+    route: [
+      [39.3606, -9.1567],
+      [39.2238, 9.1217],
+      [38.8981, 8.8856],
+      [39.0665, 8.4547],
+      [39.4576, 8.7336],
+      [39.7059, 8.9905],
+      [40.5580, 8.3193],
+      [40.5973, 8.2846],
+      [40.9355, 8.2275],
+      [40.9684, 8.2088],
+      [40.8357, 8.4021],
+      [40.7259, 8.5557],
+      [41.2421, 9.1886],
+      [41.1806, 9.3845],
+      [41.0282, 9.5439],
+      [40.9963, 9.6152],
+      [40.9395, 9.5673],
+      [39.9277, 9.6562],
+      [39.1369, 9.4316],
+      [39.2238, 9.1217],
+      [39.3606, -9.1567]
+    ],
+    stops: [
+      'Óbidos',
+      'Cagliari',
+      'Chia',
+      'Sant\'Antioco',
+      'Villacidro',
+      'Su Nuraxi de Barumini',
+      'Alghero',
+      'Fertilia',
+      'Stintino',
+      'La Pelosa',
+      'Porto Torres',
+      'Sássari',
+      'Santa Teresa Gallura',
+      'Palau',
+      'Porto Rotondo',
+      'Golfo Aranci',
+      'Pittulongu',
+      'Tortolì',
+      'Solanas',
+      'Cagliari',
+      'Óbidos'
+    ],
+    summary: 'De Óbidos até à Sardenha para dar a volta completa à ilha: de Cagliari e Chia até La Pelosa, Santa Teresa Gallura, Palau, Golfo Aranci e Tortolì.',
+    story: [
+      'Saímos de casa com o sonho de dar a volta completa à Sardenha e descobrir a ilha sem pressas. Começámos por Cagliari e descemos logo até Chia e Sant\'Antioco, onde nos rendemos às primeiras praias de areia clara, passadiços de madeira e calas escondidas entre rochas.',
+      'Pelo caminho entrámos no interior por Villacidro e parámos em Su Nuraxi de Barumini, antes de subir pela costa oeste entre torres antigas à beira-mar, o arco natural de S\'Archittu e fins de tarde com um Aperol Spritz a olhar o horizonte. Em Alghero e Fertilia aproveitámos o ritmo descontraído junto ao mar até chegar a Stintino e a La Pelosa, onde a água transparente parece mesmo saída de um postal.',
+      'Seguimos por Porto Torres e Sássari rumo ao norte, até Santa Teresa Gallura e Palau. Ali o granito esculpido pelo vento encontra o mar azul-turquesa em cada curva, e ainda apanhámos um barco para explorar as enseadas de areia branca à volta do arquipélago de La Maddalena.',
+      'A descida pela costa leste levou-nos por Porto Rotondo, Golfo Aranci e Pittulongu, sempre com a silhueta da Ilha de Tavolara no horizonte, seguindo depois por Tortolì e Solanas até fechar o círculo em Cagliari. Pelo meio houve muita comida boa, marinas iluminadas à noite e aquela sensação de liberdade que só uma ilha assim nos dá.'
+    ],
+    placesTitle: 'Zonas e locais a visitar na Sardenha',
+    places: [
+      'Cagliari, Chia e Sant\'Antioco · Centro histórico de Cagliari, praias de Chia e costa sudoeste',
+      'Villacidro e Su Nuraxi de Barumini · Interior montanhoso e o complexo nurágico Património Mundial',
+      'Alghero, Fertilia e costa oeste · Muralhas junto ao mar, torres costeiras e arco de S\'Archittu',
+      'Stintino e La Pelosa · Uma das praias de água mais cristalina de todo o Mediterrâneo',
+      'Santa Teresa Gallura e Palau · Praia de Rena Bianca, Capo Testa e passeio de barco a La Maddalena',
+      'Porto Rotondo, Golfo Aranci e Pittulongu · Enseadas da Costa Esmeralda e vista para a Ilha de Tavolara',
+      'Tortolì e Solanas · Regresso pela costa leste e sul até Cagliari'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/sardenha/01-capo-testa-turquesa.webp',
+        thumb: '../assets/img/viagens/sardenha/01-capo-testa-turquesa-480.webp',
+        alt: 'Enseada de água azul-turquesa entre rochas de granito em Capo Testa, Santa Teresa Gallura',
+        caption: 'Santa Teresa Gallura · Água turquesa e rochas de granito em Capo Testa.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/02-cagliari-muralhas.webp',
+        alt: 'Muralhas e edifícios coloridos no centro histórico de Cagliari',
+        caption: 'Cagliari · Ponto de partida da nossa volta completa à ilha.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/03-chia-praias.webp',
+        alt: 'Praias de areia clara e mar azul na zona de Chia, sul da Sardenha',
+        caption: 'Chia · As primeiras praias de água transparente no sul da ilha.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/04-costa-sudoeste-calas.webp',
+        alt: 'Passadiço de madeira junto às dunas e enseada escondida entre falésias na costa sudoeste',
+        caption: 'Costa sudoeste · Passadiços até ao mar e calas escondidas entre rochas.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/05-baia-costa-oeste.webp',
+        alt: 'Vista panorâmica sobre uma longa baía de areia dourada na costa oeste da Sardenha',
+        caption: 'Costa oeste · Baías enormes a perder de vista entre o verde e o azul.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/06-villacidro-telhados.webp',
+        alt: 'Vista panorâmica sobre Villacidro no interior e telhados tradicionais junto ao mar',
+        caption: 'Do interior à costa · Vista sobre Villacidro e vilas típicas da ilha.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/07-peninsula-torre-costeira.webp',
+        alt: 'Península estreita com antiga torre costeira rodeada de mar azul',
+        caption: 'Costa oeste · Penínsulas e torres antigas a vigiar o Mediterrâneo.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/08-sarchittu-aperol.webp',
+        alt: 'A Miriam em frente ao arco natural de S\'Archittu e um Aperol Spritz com vista para o mar',
+        caption: 'S\'Archittu · O arco natural no mar e um Aperol Spritz ao fim da tarde.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/09-la-pelosa-stintino.webp',
+        alt: 'Água azul-turquesa transparente na praia de La Pelosa em Stintino',
+        caption: 'Stintino · A chegada a La Pelosa, com tons de azul difíceis de acreditar.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/10-la-pelosa-baia.webp',
+        alt: 'Praia de La Pelosa com mar raso e cristalino e ilha ao fundo',
+        caption: 'La Pelosa · Mar raso, calmo e transparente até perder de vista.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/11-santa-teresa-rena-bianca.webp',
+        alt: 'Praia de Rena Bianca em Santa Teresa Gallura com a torre no topo da falésia',
+        caption: 'Santa Teresa Gallura · Praia de Rena Bianca mesmo junto à vila.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/12-santa-teresa-entardecer-ruas.webp',
+        alt: 'Luz dourada ao entardecer na praia e esquina colorida no norte da Sardenha',
+        caption: 'Santa Teresa Gallura · Luz dourada ao fim do dia e ruas cheias de cor.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/13-palau-arquipelago.webp',
+        alt: 'Vista panorâmica sobre Palau e as ilhas do arquipélago de La Maddalena',
+        caption: 'Palau · Vista lá de cima sobre a vila e o arquipélago de La Maddalena.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/14-maddalena-granito-turquesa.webp',
+        alt: 'Rochas de granito esculpidas pelo vento sobre água turquesa no norte da Sardenha',
+        caption: 'La Maddalena · Rochas de granito moldadas pelo vento sobre água cristalina.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/15-barco-norte-sardenha.webp',
+        alt: 'Passeio de barco pelo norte da Sardenha e costa rochosa vista do mar',
+        caption: 'De barco · A explorar enseadas que só se veem bem a partir do mar.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/16-enseada-areia-branca.webp',
+        alt: 'Enseada de areia branca e água límpida com barcos fundeados',
+        caption: 'Norte da Sardenha · Paragem numa enseada de areia branca e mar calmo.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/17-golfo-aranci-figarolo.webp',
+        alt: 'Vista sobre a baía de Golfo Aranci e o ilhéu de Figarolo no mar azul',
+        caption: 'Golfo Aranci · A baía vista de cima e a silhueta do ilhéu de Figarolo.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/18-pittulongu-tavolara.webp',
+        alt: 'Praia de Pittulongu com a Ilha de Tavolara a erguer-se no horizonte',
+        caption: 'Pittulongu · Um mergulho com a Ilha de Tavolara mesmo em frente.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/19-noite-marina-golfo-aranci.webp',
+        alt: 'Marina iluminada ao cair da noite e sinal de rua curioso em Golfo Aranci',
+        caption: 'À noite · Marinas iluminadas e pequenos detalhes divertidos em Golfo Aranci.'
+      },
+      {
+        src: '../assets/img/viagens/sardenha/20-sabores-sardenha.webp',
+        alt: 'Calzone acabado de sair do forno com manjericão fresco e salada de marisco mediterrânica',
+        caption: 'À mesa · Sabores da Sardenha entre calzones frescos e saladas de marisco.'
+      }
+    ]
   }
 ];
