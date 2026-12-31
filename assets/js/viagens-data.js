@@ -244,5 +244,190 @@ window.CT_VIAGENS = [
         caption: 'Santiago de Compostela · A tranquilidade da Praça do Obradoiro ao cair da noite.'
       }
     ]
+  },
+  {
+    id: 'sul-de-espanha',
+    title: 'Sul de Espanha',
+    country: 'Portugal · Espanha',
+    coords: [36.7585, -3.8755],
+    route: [
+      [39.3606, -9.1567],
+      [37.2614, -6.9447],
+      [36.5271, -6.2886],
+      [36.3022, -6.1408],
+      [36.4276, -5.1459],
+      [36.5100, -4.8824],
+      [36.7213, -4.4214],
+      [36.7585, -3.8755],
+      [36.7554, -3.8454],
+      [36.7347, -3.7385],
+      [36.7339, -3.6907],
+      [36.7434, -3.5880],
+      [36.7642, -2.6148],
+      [36.7219, -2.1927],
+      [37.4063, -1.5829],
+      [37.1773, -3.5986],
+      [37.3891, -5.9845],
+      [39.3606, -9.1567]
+    ],
+    stops: [
+      'Óbidos',
+      'Huelva',
+      'Cádis',
+      'Roche',
+      'Estepona',
+      'Marbella',
+      'Málaga',
+      'Nerja',
+      'Maro',
+      'La Herradura',
+      'Almuñécar',
+      'Salobreña',
+      'Roquetas de Mar',
+      'Cabo de Gata',
+      'Águilas',
+      'Granada',
+      'Sevilha',
+      'Óbidos'
+    ],
+    summary: 'Saímos de casa para uma grande volta pelo sul de Espanha: da Costa da Luz e Costa del Sol até Cabo de Gata e Águilas, regressando por Granada e Sevilha.',
+    story: [
+      'Saímos de casa rumo a sul com a carrinha pronta para uma grande volta pela Andaluzia e pela costa de Múrcia. Depois de passar por Huelva, começámos a entrar no ritmo do sul em Cádis e nas Calas de Roche, onde descemos pelos trilhos de areia até à água azul no meio das falésias.',
+      'Seguimos pela costa por Estepona até Marbella, onde nos perdemos pelas ruas brancas cheias de vasos azuis, flores e esplanadas animadas. Em Málaga passeámos pelo porto junto às palmeiras com o Castelo de Gibralfaro lá em cima, demos um salto à praia de La Malagueta e caminhámos pela Calle Larios.',
+      'A partir de Nerja e Maro a estrada junto ao mar ficou ainda mais bonita, com vistas lá de cima sobre águas cristalinas e falésias. Passámos por La Herradura, Almuñécar e Salobreña, onde ficámos até cair a noite junto ao castelo iluminado no alto do rochedo, antes de continuar por Roquetas de Mar até Cabo de Gata e Águilas.',
+      'Foram dias de liberdade pura, a estacionar em calas selvagens mesmo em frente ao mar, a pôr a mesa lá fora ao fim da tarde e a aproveitar o sol sem pressas. No regresso para Óbidos ainda subimos até Granada e fechámos a volta à noite em Sevilha, entre tapas, boa disposição e a Giralda iluminada sobre o centro.'
+    ],
+    placesTitle: 'Zonas e locais a visitar no Sul de Espanha',
+    places: [
+      'Cádis e Roche · Centro histórico de Cádis e Calas de Roche',
+      'Estepona e Marbella · Casco Antiguo, ruas floridas e passeio marítimo',
+      'Málaga · Muelle Uno, Castelo de Gibralfaro, Calle Larios e La Malagueta',
+      'Nerja, Maro e Salobreña · Balcón de Europa, falésias de Maro e castelo de Salobreña',
+      'Cabo de Gata e Águilas · Praias selvagens, falésias vulcânicas e calas tranquilas',
+      'Granada e Sevilha · Regresso pelo interior com paragem à noite no centro histórico'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/sul-de-espanha/01-estrada-costeira-sul-espanha.webp',
+        thumb: '../assets/img/viagens/sul-de-espanha/01-estrada-costeira-sul-espanha-480.webp',
+        alt: 'A carrinha campervan numa curva panorâmica da estrada costeira do sul de Espanha',
+        caption: 'Na estrada · A percorrer as curvas panorâmicas do sul de Espanha.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/02-campervan-noite-estrada.webp',
+        alt: 'A carrinha estacionada à noite com a porta aberta e luz interior acesa',
+        caption: 'Na estrada · Paragem de noite com a nossa casa sobre rodas pronta para descansar.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/03-cadis-centro-historico.webp',
+        alt: 'Rua pedonal animada no centro histórico de Cádis',
+        caption: 'Cádis · Passeio pelas ruas cheias de vida do centro histórico.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/04-roche-caminho-praia.webp',
+        alt: 'O Délcio e a Miriam a caminhar pelo trilho de areia rumo às Calas de Roche',
+        caption: 'Roche · A caminho da praia pelos trilhos de areia.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/05-calas-de-roche.webp',
+        alt: 'Vista das falésias avermelhadas e água azul das Calas de Roche',
+        caption: 'Calas de Roche · Água azul e falésias avermelhadas junto ao Atlântico.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/06-marbella-vasos-azuis.webp',
+        alt: 'Rua branca com vasos azuis de flores no centro histórico de Marbella',
+        caption: 'Marbella · As ruas brancas e os vasos azuis do centro histórico.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/07-marbella-centro-flores.webp',
+        alt: 'Esplanadas e varandas floridas no Casco Antiguo de Marbella',
+        caption: 'Marbella · Esplanadas animadas e flores por todo o lado.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/08-malaga-palmeral-gibralfaro.webp',
+        alt: 'El Palmeral de las Sorpresas em Málaga com o Castelo de Gibralfaro ao fundo',
+        caption: 'Málaga · Passeio junto às palmeiras do porto com o Castelo de Gibralfaro no alto.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/09-malaga-praia-malagueta.webp',
+        alt: 'Praia de La Malagueta em Málaga com chapéus de palha',
+        caption: 'Málaga · Um salto à praia de La Malagueta.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/10-malaga-calle-larios.webp',
+        alt: 'Calle Marqués de Larios no centro de Málaga',
+        caption: 'Málaga · A caminhar pela famosa Calle Larios.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/11-nerja-balcon-europa.webp',
+        alt: 'Água turquesa da Playa de Calahonda vista do Balcón de Europa em Nerja',
+        caption: 'Nerja · Vista sobre o mar azul turquesa a partir do Balcón de Europa.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/12-maro-falesias-agua-turquesa.webp',
+        alt: 'Praia e falésias de Maro vistas de cima com água transparente',
+        caption: 'Maro · Falésias e praias de água cristalina vistas lá de cima.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/13-salobrena-castelo-entardecer.webp',
+        alt: 'Castelo de Salobreña e casas brancas iluminadas ao entardecer',
+        caption: 'Salobreña · O castelo no alto do rochedo com a luz do fim de tarde.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/14-salobrena-miriam-noite.webp',
+        alt: 'A Miriam a sorrir à noite na praia junto ao Peñón de Salobreña',
+        caption: 'Salobreña · Passeio à noite na praia junto ao rochedo iluminado.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/15-costa-tropical-baia.webp',
+        alt: 'Vista panorâmica sobre a baía azul na Costa Tropical rumo a Roquetas de Mar',
+        caption: 'Costa Tropical · Vista panorâmica sobre a baía a caminho de Roquetas de Mar.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/16-cala-selvagem-campervan.webp',
+        alt: 'A carrinha campervan estacionada mesmo junto à água numa cala selvagem',
+        caption: 'Cabo de Gata e Águilas · Estacionados em cima do mar numa cala tranquila.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/17-jantar-beira-mar.webp',
+        alt: 'Mesa posta à beira-mar com pão, petiscos e cerveja fresca ao entardecer',
+        caption: 'À beira-mar · O melhor restaurante do mundo, com mesa posta mesmo em frente às ondas.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/18-cabo-de-gata-praia.webp',
+        alt: 'A Miriam relaxada na cadeira de praia em Cabo de Gata com os montes vulcânicos ao fundo',
+        caption: 'Cabo de Gata · Dias calmos de sol, mar azul e paisagem selvagem.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/19-cabo-de-gata-panoramica.webp',
+        alt: 'Vista panorâmica das colinas e baía selvagem no Parque Natural de Cabo de Gata',
+        caption: 'Cabo de Gata · Natureza intacta até onde a vista alcança.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/20-miriam-margarita.webp',
+        alt: 'A Miriam a rir à gargalhada com uma margarita de manga',
+        caption: 'À mesa · Boa disposição e gargalhadas ao fim do dia.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/21-nachos-mesa.webp',
+        alt: 'Prato de nachos com guacamole, jalapeños e feijão com queijo gratinado',
+        caption: 'À mesa · Nachos bem servidos para repor energias.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/22-sevilha-avenida-catedral-noite.webp',
+        alt: 'Avenida de la Constitución em Sevilha ao anoitecer com a Catedral iluminada',
+        caption: 'Sevilha · Regresso à noite pela Avenida de la Constitución com a Catedral ao fundo.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/23-sevilha-huevos-rotos.webp',
+        alt: 'Prato de huevos rotos com presunto ibérico e pimentos padron',
+        caption: 'Sevilha à mesa · Huevos rotos com presunto ibérico para fechar a noite.'
+      },
+      {
+        src: '../assets/img/viagens/sul-de-espanha/24-sevilha-giralda-noite.webp',
+        alt: 'Torre da Giralda iluminada a dourado à noite em Sevilha',
+        caption: 'Sevilha · A Giralda iluminada a dourado a despedir-se de nós.'
+      }
+    ]
   }
 ];
