@@ -1,6 +1,7 @@
 /* CamperTwins — Mapa dinâmico interativo (destinos + percursos por países) e folha de história */
 {
-  const trips = window.CT_VIAGENS || [];
+  const stopCount = t => (Array.isArray(t.stops) ? t.stops.length : (Array.isArray(t.route) ? t.route.length : 0));
+  const trips = [...(window.CT_VIAGENS || [])].sort((a, b) => stopCount(b) - stopCount(a));
   const home = window.CT_VIAGENS_HOME;
   const mapEl = document.getElementById('trips-map');
   const listEl = document.getElementById('trips-grid');
