@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Viagens em família de autocaravana | CamperTwins</title>
+<title>Viagens que nos marcaram | CamperTwins</title>
 <meta name="claude:search" content="Pré-visualização do site da CamperTwins, uma família de quatro que viaja de autocaravana a partir de Óbidos. Estilo Material com barra lateral de navegação e cartões arredondados, adaptado a telemóvel, dobrável, tablet e computador.">
-<meta name="description" content="Roteiros de autocaravana em família: Croácia, Albânia, Menorca, Malta, Grécia e road trips pela Europa.">
+<meta name="description" content="Viagens que nos marcaram de autocaravana: mapa interativo com histórias e fotografias pela Europa, da Croácia e Albânia à Sardenha, Menorca e Bretanha.">
 <link rel="canonical" href="https://www.campertwins.pt/viagens/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="CamperTwins">
-<meta property="og:title" content="Viagens em família de autocaravana | CamperTwins"><meta property="og:description" content="Roteiros de autocaravana em família: Croácia, Albânia, Menorca, Malta, Grécia e road trips pela Europa.">
+<meta property="og:title" content="Viagens que nos marcaram | CamperTwins"><meta property="og:description" content="Mapa interativo das viagens que nos marcaram de autocaravana, com histórias e fotografias em família.">
 <meta property="og:image" content="https://www.campertwins.pt/assets/img/hero.webp"><meta property="og:locale" content="pt_PT">
 <meta name="theme-color" content="#f8fafb"><meta name="color-scheme" content="light">
 <link rel="icon" href="../assets/img/favicon.png?v=244dc687" type="image/png">
 <link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=e4f64e8e">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="CamperTwins"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/inter-latin.woff2?v=1795f650) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
-<link rel="stylesheet" href="../assets/css/site.css?v=ae17fcf4">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261231">
+<link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css?v=194">
+<link rel="stylesheet" href="../assets/css/viagens.css?v=20261231-3">
 </head><body>
 
 <header class="bar"><button class="icon-btn menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -21,15 +23,83 @@
 <button type="button" class="pill outline install" aria-label="Instalar a app CamperTwins" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg><span class="lbl">Instalar app</span></button><a class="pill tonal login" href="../trabalhar-na-estrada/#entrar"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span class="lbl">Entrar</span></a></header>
 <nav class="rail" id="nav" aria-label="Principal"><div class="drawer-brand"><img src="../assets/img/logo.webp?v=7f505e16" alt="" width="32" height="32">CamperTwins</div><a href="../"><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg></span>Início</a><a href="../familia/"><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="6" r="2.5"/><circle cx="16" cy="6" r="2.5"/><circle cx="6.5" cy="14" r="1.8"/><circle cx="17.5" cy="14" r="1.8"/><path d="M4 21c0-3 2-5 4-5M20 21c0-3-2-5-4-5M8 12c-1.5 0-3 1-3.5 2M16 12c1.5 0 3 1 3.5 2"/></svg></span>A nossa família</a><a href="../viagens/" aria-current=page><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></span>Viagens</a><a href="../autocaravana/"><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16V7a2 2 0 0 1 2-2h11l4 4 3 2v5h-2"/><path d="M2 16h3M10 16h5"/><circle cx="7.5" cy="16.5" r="2"/><circle cx="17.5" cy="16.5" r="2"/><path d="M5 8h4v3H5zM12 8h3"/></svg></span>Autocaravana</a><a href="../onde-comer/"><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v8a2 2 0 0 0 2 2v8M10 3v8a2 2 0 0 1-2 2M8 3v6M17 21V3c-2 1-3 4-3 7h3"/></svg></span>Onde comer</a><a href="../trabalhar-na-estrada/"><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="10" rx="1.5"/><path d="M2 19h20"/></svg></span>Trabalhar na estrada</a><a href="../loja/"><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg></span>Loja</a><a href="../contacto/"><span class="ind"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>Contacto</a></nav>
 <div class="scrim"></div>
-<main><div class="wrap"><section class="page-title"><h1>Viagens em família</h1><p>Os lugares que mais nos marcaram e as road trips que valeu a pena fazer. Uma seleção pessoal, não um ranking.</p></section>
-<div class="chips" role="group" aria-label="Filtrar viagens"><button type="button" data-tag="todos" aria-pressed="true">Todas</button><button type="button" data-tag="top5" aria-pressed="false">Top 5</button><button type="button" data-tag="roadtrip" aria-pressed="false">Road trips</button></div>
-<div class="grid" data-list><article class="card" data-tags="top5"><div class="ph"><img fetchpriority="high" srcset="../assets/img/croacia-480.webp?v=2708c145 480w, ../assets/img/croacia-800.webp?v=b4744c60 800w, ../assets/img/croacia.webp?v=c61516d8 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/croacia.webp?v=c61516d8" alt="Croácia" width="1400" height="875"></div><div class="bd"><span class="tag">Top 5</span><h3>Croácia</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="top5"><div class="ph"><img srcset="../assets/img/albania-480.webp?v=d77ef4fa 480w, ../assets/img/albania-800.webp?v=ecfe1c62 800w, ../assets/img/albania.webp?v=ed4d48ba 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/albania.webp?v=ed4d48ba" alt="Albânia" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Top 5</span><h3>Albânia</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="top5"><div class="ph"><img srcset="../assets/img/menorca-480.webp?v=d1ac4f0e 480w, ../assets/img/menorca-800.webp?v=c6375c9b 800w, ../assets/img/menorca.webp?v=bfd1b52c 1039w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/menorca.webp?v=bfd1b52c" alt="Menorca" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Top 5</span><h3>Menorca</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="top5"><div class="ph"><img srcset="../assets/img/malta-480.webp?v=c3ffb6da 480w, ../assets/img/malta-800.webp?v=327d97d0 800w, ../assets/img/malta.webp?v=a17d215a 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/malta.webp?v=a17d215a" alt="Malta" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Top 5</span><h3>Malta</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="top5"><div class="ph"><img srcset="../assets/img/grecia-480.webp?v=c0b38dd3 480w, ../assets/img/grecia-800.webp?v=7fc14a45 800w, ../assets/img/grecia.webp?v=592c0225 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/grecia.webp?v=592c0225" alt="Grécia" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Top 5</span><h3>Grécia</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="roadtrip"><div class="ph"><img srcset="../assets/img/costa-blanca-480.webp?v=96cda7d6 480w, ../assets/img/costa-blanca-800.webp?v=cbfe4655 800w, ../assets/img/costa-blanca.webp?v=e30f6a39 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/costa-blanca.webp?v=e30f6a39" alt="Costa Blanca" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Road trip</span><h3>Costa Blanca</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="roadtrip"><div class="ph"><img srcset="../assets/img/galiza-asturias-480.webp?v=ff308f28 480w, ../assets/img/galiza-asturias-800.webp?v=e77c6504 800w, ../assets/img/galiza-asturias.webp?v=fce18016 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/galiza-asturias.webp?v=fce18016" alt="Galiza e Astúrias" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Road trip</span><h3>Galiza e Astúrias</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="roadtrip"><div class="ph"><img srcset="../assets/img/sardenha-480.webp?v=c18f443f 480w, ../assets/img/sardenha-800.webp?v=bd3a3ebb 800w, ../assets/img/sardenha.webp?v=08293c7b 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/sardenha.webp?v=08293c7b" alt="Sardenha" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Road trip</span><h3>Sardenha</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="roadtrip"><div class="ph"><img srcset="../assets/img/costa-amalfitana-480.webp?v=d2acb9ec 480w, ../assets/img/costa-amalfitana-800.webp?v=e16f7d22 800w, ../assets/img/costa-amalfitana.webp?v=bac40b23 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/costa-amalfitana.webp?v=bac40b23" alt="Costa Amalfitana" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Road trip</span><h3>Costa Amalfitana</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article><article class="card" data-tags="roadtrip"><div class="ph"><img srcset="../assets/img/bretanha-480.webp?v=84b860e6 480w, ../assets/img/bretanha-800.webp?v=a1c0caa3 800w, ../assets/img/bretanha.webp?v=888097dd 1122w" sizes="(max-width: 599px) 100vw, (max-width: 1099px) 50vw, 360px" src="../assets/img/bretanha.webp?v=888097dd" alt="Bretanha" loading="lazy" width="1400" height="875"></div><div class="bd"><span class="tag">Road trip</span><h3>Bretanha</h3><p>Roteiro, pernoitas, custos e vídeo.</p><span class="tag soon">Artigo em preparação</span></div></article></div>
-<section class="sec"><div class="sec-head"><div><h2>Guias práticos</h2><p>Informações práticas verificadas antes de publicar.</p></div></div>
-<div class="grid"><article class="card"><div class="bd"><span class="tag">Guia</span><h3>Onde pernoitar de autocaravana em Portugal</h3><p>Áreas de serviço, parques e regras, verificadas antes de publicar.</p><span class="tag soon">Em preparação</span></div></article><article class="card"><div class="bd"><span class="tag">Guia</span><h3>Viajar de autocaravana com gémeos pequenos</h3><p>O que levamos, rotinas e como escolhemos as paragens.</p><span class="tag soon">Em preparação</span></div></article><article class="card"><div class="bd"><span class="tag">Guia</span><h3>A nossa checklist de partida</h3><p>Tudo o que confirmamos antes de sair de Óbidos.</p><span class="tag soon">Em preparação</span></div></article></div></section>
+<main><div class="wrap">
+<section class="page-title">
+  <h1>Viagens que nos marcaram</h1>
+  <p>Explora o mapa das viagens que guardamos no coração. Toca em qualquer destino no mapa ou na lista abaixo para abrir a história e as fotografias dessa viagem.</p>
+</section>
+
+<div class="trips-bar">
+  <span class="trips-count" id="trips-count"></span>
+  <button type="button" class="pill outline map-reset" id="map-reset">Ver mapa todo</button>
+</div>
+
+<section class="map-shell" aria-label="Mapa interativo das viagens CamperTwins">
+  <div id="trips-map"></div>
+  <div class="map-hint" aria-hidden="true">
+    <span class="dot"></span>Destinos
+    <span class="line"></span>Percursos
+    <span>· Toca para abrir</span>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="grid" id="trips-grid"></div>
+</section>
+
 </div></main>
+
+<dialog id="trip-dialog" class="trip-dialog" closedby="any" aria-labelledby="trip-title">
+  <div class="td-head">
+    <span class="td-country" id="td-country"></span>
+    <form method="dialog">
+      <button type="submit" class="td-close" aria-label="Fechar história" autofocus>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <div class="td-body">
+    <div class="td-gallery">
+      <img id="td-img" src="" alt="" width="1400" height="875">
+      <div class="td-gal-nav">
+        <button type="button" class="td-gal-btn" id="td-img-prev" aria-label="Foto anterior" hidden>‹</button>
+        <button type="button" class="td-gal-btn" id="td-img-next" aria-label="Foto seguinte" hidden>›</button>
+      </div>
+      <span class="td-gal-count" id="td-count" hidden></span>
+    </div>
+    <p class="td-caption" id="td-caption"></p>
+    <div class="td-thumbs" id="td-thumbs" hidden></div>
+
+    <div class="td-content">
+      <h1 id="trip-title"></h1>
+      <div class="td-route" id="td-route-box" hidden>
+        <div id="td-route-stops"></div>
+      </div>
+      <div class="td-story" id="td-story"></div>
+      <div class="td-highlights">
+        <h2>O que mais nos marcou</h2>
+        <ul id="td-highlights"></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="td-foot">
+    <button type="button" class="pill outline" id="td-focus-map">Ver no mapa</button>
+    <div class="td-nav-group">
+      <button type="button" class="pill tonal" id="td-prev-trip">‹ Anterior</button>
+      <button type="button" class="pill tonal" id="td-next-trip">Seguinte ›</button>
+    </div>
+  </div>
+</dialog>
+
 <footer class="foot"><div class="wrap"><span>© 2026 CamperTwins · Óbidos</span>
 <span class="social"><a class="soc" href="https://www.instagram.com/campertwins.pt/" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a class="soc" href="https://youtube.com/@campertwinspt" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8zM10 15.1V8.9l5.2 3.1z" fill="currentColor"/></svg></a><a class="soc" href="https://www.facebook.com/share/19FkYLCmQr/" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></svg></a></span>
 <span class="end"></span><a href="../loja/">Loja</a><a href="../privacidade/">Privacidade</a></div></footer>
 <div class="install-sheet" role="dialog" aria-modal="true" aria-labelledby="ins-t" hidden><div class="sheet"><img src="../assets/img/icon-192.png" alt="" width="56" height="56"><h2 id="ins-t">Instalar a CamperTwins</h2><p class="ins-txt"></p><button type="button" class="pill filled ins-ok">Percebi</button></div></div>
-<script>window.CT_PRE="../";</script><script src="../assets/js/site.js?v=1f869341" defer></script>
+<script>window.CT_PRE="../";</script>
+<script src="../assets/js/site.js?v=1f869341" defer></script>
+<script src="../assets/vendor/leaflet/leaflet.js?v=194" defer></script>
+<script src="../assets/js/viagens-data.js?v=20261231-3" defer></script>
+<script src="../assets/js/viagens.js?v=20261231-2" defer></script>
 </body></html>
