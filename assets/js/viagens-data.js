@@ -114,5 +114,135 @@ window.CT_VIAGENS = [
         caption: 'Mérida · Pelas galerias interiores de pedra do Anfiteatro.'
       }
     ]
+  },
+  {
+    id: 'norte-portugal-galiza',
+    title: 'Norte de Portugal e Galiza',
+    country: 'Portugal · Espanha',
+    coords: [42.8805, -8.5457],
+    route: [
+      [39.3606, -9.1567],
+      [41.6932, -8.8329],
+      [42.0282, -8.6440],
+      [42.1190, -8.8498],
+      [42.2406, -8.7207],
+      [42.2886, -8.7115],
+      [42.4310, -8.6444],
+      [42.4002, -8.8069],
+      [42.8805, -8.5457],
+      [42.3358, -7.8639],
+      [41.3006, -7.7441],
+      [40.6566, -7.9125],
+      [39.3606, -9.1567]
+    ],
+    stops: [
+      'Óbidos',
+      'Viana do Castelo',
+      'Valença',
+      'Baiona',
+      'Vigo',
+      'Meira',
+      'Pontevedra',
+      'Sanxenxo',
+      'Santiago de Compostela',
+      'Ourense',
+      'Vila Real',
+      'Viseu',
+      'Óbidos'
+    ],
+    summary: 'Saímos de casa rumo a norte pelo Minho e pelas Rias Baixas até Santiago de Compostela, com regresso pelo interior por Ourense, Vila Real e Viseu.',
+    story: [
+      'Saímos de casa rumo a norte com a autocaravana pronta para um passeio grande pelo Minho e pela Galiza. A primeira paragem foi em Viana do Castelo, entre a subida ao Santuário de Santa Luzia e os passeios à noite pela Praça da República e pelas ruas cheias de luzes de Natal.',
+      'Seguimos depois até Valença para atravessar a fronteira sobre o rio Minho, depois de uma volta pelas muralhas da fortaleza. Já na Galiza, fomos subindo pela costa por Baiona e chegámos a Vigo, onde nos perdemos no meio das luzes de Natal da Porta do Sol e nas paragens divertidas com os miúdos, sempre com o nosso cantinho quente à espera dentro da autocaravana.',
+      'Continuámos junto à Ria de Vigo por Meira, passámos por Pontevedra e Sanxenxo e aproveitámos o melhor das Rias Baixas, com direito a um arroz de lavagante que soube a ouro depois de tanto passeio. Em Santiago de Compostela caminhámos pela Praça do Obradoiro e pela Praça das Praterias, tanto de dia como ao cair da noite, com a Catedral ali mesmo à nossa frente.',
+      'Para fechar a volta, descemos pelo interior com paragens em Ourense, Vila Real e Viseu até regressar a Óbidos. Foi um daqueles percursos longos e cheios de contrastes, entre mar, rias, cidades históricas e muitas horas boas em família na estrada.'
+    ],
+    placesTitle: 'Zonas e locais a visitar no Norte de Portugal e na Galiza',
+    places: [
+      'Viana do Castelo · Santuário de Santa Luzia e Praça da República',
+      'Valença · Fortaleza de Valença e vista sobre o rio Minho',
+      'Baiona e Vigo · Costa galega, Porta do Sol e centro iluminado',
+      'Meira, Pontevedra e Sanxenxo · Ria de Vigo e Rias Baixas',
+      'Santiago de Compostela · Catedral, Praça do Obradoiro e Praça das Praterias',
+      'Ourense, Vila Real e Viseu · Regresso pelo interior entre termas e centros históricos'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/01-viana-santa-luzia.webp',
+        thumb: '../assets/img/viagens/norte-portugal-galiza/01-viana-santa-luzia-480.webp',
+        alt: 'Santuário de Santa Luzia em Viana do Castelo',
+        caption: 'Viana do Castelo · O Santuário de Santa Luzia no alto do monte.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/02-viana-praca-republica-natal.webp',
+        alt: 'Praça da República em Viana do Castelo iluminada à noite',
+        caption: 'Viana do Castelo · Passeio à noite pela Praça da República iluminada.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/03-viana-luzes-natal.webp',
+        alt: 'Avenida iluminada com decorações de Natal em Viana do Castelo',
+        caption: 'Viana do Castelo · As luzes de Natal no centro da cidade.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/04-valenca-fortaleza-rio-minho.webp',
+        alt: 'Vista das muralhas da Fortaleza de Valença sobre o rio Minho e a ponte para Tui',
+        caption: 'Valença · Vista das muralhas da fortaleza sobre o rio Minho e a ponte internacional.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/05-autocaravana-gemeos.webp',
+        alt: 'O Ravi e a Ariana aconchegados na cama da autocaravana',
+        caption: 'Na estrada · O nosso cantinho quente dentro da autocaravana entre paragens.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/06-vigo-porta-do-sol-natal.webp',
+        alt: 'Porta do Sol em Vigo com as luzes de Natal',
+        caption: 'Vigo · Passeio à noite pela Porta do Sol iluminada de Natal.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/07-vigo-miriam-ariana-botas-natal.webp',
+        alt: 'A Miriam com a Ariana ao colo nas botas gigantes do Pai Natal em Vigo',
+        caption: 'Vigo · A Miriam e a Ariana nas botas gigantes do Pai Natal.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/08-meira-ria-de-vigo.webp',
+        alt: 'Margem de Meira junto à Ria de Vigo',
+        caption: 'Meira · Paragem tranquila junto às águas da Ria de Vigo.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/09-ria-vigo-ponte-rande.webp',
+        alt: 'Ria de Vigo com a Ponte de Rande ao fundo',
+        caption: 'Ria de Vigo · A ria serena com a Ponte de Rande lá ao fundo.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/10-rias-baixas-costa.webp',
+        alt: 'Paisagem costeira das Rias Baixas na Galiza',
+        caption: 'Rias Baixas · A calma da costa galega entre Pontevedra e Sanxenxo.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/11-galiza-arroz-lavagante.webp',
+        alt: 'Tacho de arroz de lavagante servido à mesa na Galiza',
+        caption: 'Galiza à mesa · Um arroz de lavagante que soube a ouro.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/12-santiago-catedral-obradoiro.webp',
+        alt: 'Catedral de Santiago de Compostela vista da Praça do Obradoiro',
+        caption: 'Santiago de Compostela · A imponente Catedral na Praça do Obradoiro.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/13-santiago-praca-praterias.webp',
+        alt: 'Praça das Praterias e Torre do Relógio em Santiago de Compostela',
+        caption: 'Santiago de Compostela · A Praça das Praterias e a Torre do Relógio.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/14-santiago-palacio-raxoi.webp',
+        alt: 'Palácio de Raxoi na Praça do Obradoiro em Santiago de Compostela',
+        caption: 'Santiago de Compostela · O Palácio de Raxoi na Praça do Obradoiro.'
+      },
+      {
+        src: '../assets/img/viagens/norte-portugal-galiza/15-santiago-obradoiro-noite.webp',
+        alt: 'Praça do Obradoiro iluminada à noite em Santiago de Compostela',
+        caption: 'Santiago de Compostela · A tranquilidade da Praça do Obradoiro ao cair da noite.'
+      }
+    ]
   }
 ];
