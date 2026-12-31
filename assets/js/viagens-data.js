@@ -803,5 +803,157 @@ window.CT_VIAGENS = [
         caption: 'À mesa · Sabores da Sardenha entre calzones frescos e saladas de marisco.'
       }
     ]
+  },
+  {
+    id: 'malta',
+    title: 'Malta',
+    country: 'Malta',
+    coords: [35.8989, 14.5146],
+    route: [
+      [35.8575, 14.4775],
+      [35.8419, 14.5431],
+      [35.8622, 14.5670],
+      [35.8989, 14.5146],
+      [35.9184, 14.4898],
+      [35.9506, 14.4156],
+      [35.9564, 14.3622],
+      [36.0136, 14.3242],
+      [36.0269, 14.2850],
+      [36.0378, 14.2942],
+      [36.0444, 14.2397],
+      [35.9608, 14.3413],
+      [35.9397, 14.3547],
+      [35.9061, 14.3961],
+      [35.8858, 14.4031],
+      [35.8719, 14.4411],
+      [35.8556, 14.4364],
+      [35.8347, 14.4583],
+      [35.8575, 14.4775]
+    ],
+    stops: [
+      'Luqa',
+      'Marsaxlokk',
+      'Marsaskala',
+      'Valeta',
+      'St. Julian\'s',
+      'St. Paul\'s Bay',
+      'Mellieħa',
+      'Blue Lagoon',
+      'Għajnsielem',
+      'Nadur',
+      'Għawdex (Gozo)',
+      'Popeye Village',
+      'Il-Manikata',
+      'Wildlife Park',
+      'Mdina',
+      'Żebbuġ',
+      'Siġġiewi',
+      'Qrendi',
+      'Luqa'
+    ],
+    summary: 'Uma volta completa por Malta, Comino e Gozo: dos barcos coloridos de Marsaxlokk e das ruas de Valeta até Popeye Village, Blue Lagoon, Gozo e Mdina.',
+    story: [
+      'Aterrámos em Luqa prontos para descobrir Malta de ponta a ponta. Começámos logo pelo sul, em Marsaxlokk, onde os barcos tradicionais pintados de cores vivas enchem a baía de vida, seguindo depois por Marsaskala até à capital, Valeta. Entre varandas de madeira coloridas, bandeiras ao vento e passeios ao fim da tarde junto à água em St. Julian\'s e St. Paul\'s Bay, a ilha conquistou-nos logo nos primeiros dias.',
+      'Subimos até Mellieħa e apanhámos o mar rumo à Blue Lagoon, em Comino, e depois à ilha vizinha de Gozo (Għawdex), passando por Għajnsielem e Nadur. Em Gozo tivemos a sorte de ver ao vivo a famosa Janela Azul sobre o mar e de aproveitar a areia dourada de Ramla Bay antes de regressar à ilha principal.',
+      'Um dos dias mais divertidos foi sem dúvida em Popeye Village, em Anchor Bay. Passeámos pelas casas tortas de madeira, explorámos todos os recantos da aldeia e ainda demos uma volta de barco naquela baía de água verde-esmeralda, sempre com muitas gargalhadas pelo meio.',
+      'Antes de fechar a volta em Luqa ainda passámos por Il-Manikata e pelo Wildlife Park, perdendo-nos depois pelas ruelas de pedra dourada de Mdina, a Cidade Silenciosa, com uma vista panorâmica incrível sobre toda a ilha. Regressámos por Żebbuġ, Siġġiewi e Qrendi com a sensação de que uma ilha tão pequena consegue guardar mundos inteiros.'
+    ],
+    placesTitle: 'Zonas e locais a visitar em Malta',
+    places: [
+      'Marsaxlokk e Marsaskala · Porto piscatório dos barcos tradicionais luzzu e passeio junto ao mar',
+      'Valeta e St. Julian\'s · Republic Street, varandas maltesas, muralhas e baía ao entardecer',
+      'Mellieħa e Popeye Village · Mellieħa Bay, aldeia de madeira e passeio de barco em Anchor Bay',
+      'Blue Lagoon e Gozo (Għawdex) · Águas cristalinas de Comino, Għajnsielem, Nadur e Ramla Bay',
+      'Mdina · Ruelas medievais da Cidade Silenciosa e miradouro panorâmico sobre a ilha',
+      'Il-Manikata, Żebbuġ, Siġġiewi e Qrendi · Aldeias tradicionais e costa sul de Malta'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/malta/01-marsaxlokk-luzzu.webp',
+        thumb: '../assets/img/viagens/malta/01-marsaxlokk-luzzu-480.webp',
+        alt: 'Barcos tradicionais luzzu pintados de azul, amarelo e vermelho na baía de Marsaxlokk em Malta',
+        caption: 'Marsaxlokk · Os icónicos barcos coloridos luzzu na baía piscatória.'
+      },
+      {
+        src: '../assets/img/viagens/malta/02-chegada-malta.webp',
+        alt: 'O Délcio e a Miriam a sorrir à chegada a Malta junto ao avião',
+        caption: 'Chegada a Malta · Aterrámos em Luqa prontos para descobrir a ilha.'
+      },
+      {
+        src: '../assets/img/viagens/malta/02b-mellieha-bay.webp',
+        alt: 'Vista panorâmica da praia e baía de Mellieħa Bay em Malta',
+        caption: 'Mellieħa Bay · Sol, mar azul e chapéus de sol até perder de vista.'
+      },
+      {
+        src: '../assets/img/viagens/malta/03-rotunda-noite.webp',
+        alt: 'Igreja maltesa monumental iluminada a dourado à noite',
+        caption: 'Malta à noite · Igrejas monumentais iluminadas a dourado em cada vila.'
+      },
+      {
+        src: '../assets/img/viagens/malta/04-valeta-ruas-varandas.webp',
+        alt: 'Rua animada no centro de Valeta com varandas maltesas e bandeiras',
+        caption: 'Valeta · Ruas cheias de vida, bandeiras e varandas tradicionais.'
+      },
+      {
+        src: '../assets/img/viagens/malta/05-valeta-centro-guarda.webp',
+        alt: 'Passeio pelo centro histórico de Valeta e guarda junto ao palácio',
+        caption: 'Valeta · A descobrir a capital a pé entre palácios, pedra dourada e história.'
+      },
+      {
+        src: '../assets/img/viagens/malta/06-valeta-entardecer-baia.webp',
+        alt: 'O Délcio e a Miriam junto à baía ao entardecer com barcos e luzes de Valeta ao fundo',
+        caption: 'Valeta e St. Julian\'s · Fim de tarde tranquilo junto à água.'
+      },
+      {
+        src: '../assets/img/viagens/malta/07-popeye-village-vista.webp',
+        alt: 'Vista geral da aldeia de madeira Popeye Village sobre a baía azul de Anchor Bay',
+        caption: 'Popeye Village · A aldeia de madeira encaixada na falésia sobre Anchor Bay.'
+      },
+      {
+        src: '../assets/img/viagens/malta/08-popeye-village-nos-dois.webp',
+        alt: 'O Délcio e a Miriam a sorrir no miradouro sobre Popeye Village',
+        caption: 'Popeye Village · Paragem obrigatória no miradouro antes de descer à aldeia.'
+      },
+      {
+        src: '../assets/img/viagens/malta/09-popeye-village-ruas.webp',
+        alt: 'Casas coloridas de madeira ao longo da rua principal de Popeye Village',
+        caption: 'Popeye Village · Casas coloridas e cheias de detalhes em cada esquina.'
+      },
+      {
+        src: '../assets/img/viagens/malta/10-popeye-village-anchor-bay.webp',
+        alt: 'Casa de madeira sobre estacas com a água verde-esmeralda de Anchor Bay ao fundo',
+        caption: 'Anchor Bay · A água cristalina mesmo aos pés da aldeia.'
+      },
+      {
+        src: '../assets/img/viagens/malta/11-popeye-village-detalhes.webp',
+        alt: 'Cenário de boxe e a Miriam a brincar com um peixe de adereço dentro de Popeye Village',
+        caption: 'Popeye Village · Boa disposição e cenários divertidos lá dentro.'
+      },
+      {
+        src: '../assets/img/viagens/malta/12-popeye-village-barco.webp',
+        alt: 'O Délcio e a Miriam de colete salva-vidas no passeio de barco em Anchor Bay',
+        caption: 'Anchor Bay · Passeio de barco na baía com muitas gargalhadas.'
+      },
+      {
+        src: '../assets/img/viagens/malta/13-gozo-azure-window.webp',
+        alt: 'O arco natural da Janela Azul (Azure Window) sobre o mar em Gozo',
+        caption: 'Gozo (Għawdex) · A inesquecível Janela Azul sobre o Mediterrâneo.'
+      },
+      {
+        src: '../assets/img/viagens/malta/14-gozo-janela-azul-ramla.webp',
+        alt: 'A Miriam junto à Janela Azul em Gozo e a praia de areia dourada de Ramla Bay',
+        caption: 'Gozo · Entre a costa rochosa da Janela Azul e a areia dourada de Ramla Bay.'
+      },
+      {
+        src: '../assets/img/viagens/malta/15-mdina-ruelas-pedra.webp',
+        alt: 'Ruelas estreitas e silenciosas em pedra calcária dourada em Mdina',
+        caption: 'Mdina · A perdermo-nos nas ruelas calmas da Cidade Silenciosa.'
+      },
+      {
+        src: '../assets/img/viagens/malta/16-mdina-vista-ilha.webp',
+        alt: 'Vista panorâmica desde as muralhas de Mdina sobre os campos de Malta até ao mar',
+        caption: 'Mdina · Vista aberta lá de cima sobre metade da ilha.'
+      }
+    ]
   }
 ];
