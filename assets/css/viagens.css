@@ -65,9 +65,11 @@ dialog.trip-dialog::backdrop{background:rgba(15,23,32,.52);backdrop-filter:blur(
 
 .td-content{padding:20px 22px 0}
 .td-content h1{margin:0 0 12px;font-size:clamp(24px,4vw,32px);line-height:1.15;letter-spacing:-.02em}
-.td-route{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 16px;padding:10px 14px;border-radius:14px;background:#eef5ff;color:#1d1d1f;font-size:13px;font-weight:600}
+.td-route{margin:0 0 16px;padding:12px 14px;border-radius:14px;background:#eef5ff;color:#1d1d1f;font-size:13px;font-weight:600;line-height:1.4}
 .td-route[hidden]{display:none}
-.td-route i{font-style:normal;color:#0071e3;font-weight:700}
+#td-route-stops{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+#td-route-stops span{white-space:nowrap}
+#td-route-stops i{font-style:normal;color:#0071e3;font-weight:700;line-height:1}
 
 .td-story p{margin:0 0 14px;font-size:15.5px;line-height:1.65;color:#2c2c2e}
 .td-story p:last-child{margin-bottom:0}
