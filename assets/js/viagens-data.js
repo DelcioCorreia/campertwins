@@ -1466,5 +1466,154 @@ window.CT_VIAGENS = [
         caption: 'Vida local · Retratos autênticos das ruas e das pessoas que encontrámos.'
       }
     ]
+  },
+  {
+    id: 'de-obidos-a-veneza',
+    title: 'De Óbidos a Veneza',
+    country: 'Portugal · Espanha · França · Itália',
+    coords: [45.4408, 12.3155],
+    route: [
+      [39.3606, -9.1567],
+      [40.4168, -3.7038],
+      [41.3874, 2.1686],
+      [43.6108, 3.8767],
+      [43.2965, 5.3698],
+      [43.7102, 7.2620],
+      [44.4056, 8.9463],
+      [44.8015, 10.3279],
+      [44.4949, 11.3426],
+      [45.4408, 12.3155],
+      [45.6983, 9.6773],
+      [43.6047, 1.4442],
+      [39.8628, -4.0273],
+      [38.8794, -6.9707],
+      [39.3606, -9.1567]
+    ],
+    stops: [
+      'Óbidos',
+      'Madrid',
+      'Barcelona',
+      'Montpellier',
+      'Marselha',
+      'Nice',
+      'Génova',
+      'Parma',
+      'Bolonha',
+      'Veneza',
+      'Bérgamo',
+      'Toulouse',
+      'Toledo',
+      'Badajoz',
+      'Óbidos'
+    ],
+    summary: 'Uma grande roadtrip por quatro países até Veneza: de Madrid e Barcelona pela Côte d\'Azur até ao norte de Itália, regressando por Bérgamo, Toulouse e Toledo.',
+    story: [
+      'Saímos de casa com um grande objetivo na cabeça: atravessar Espanha e o sul de França até chegar a Veneza. A primeira grande paragem foi Madrid, onde passeámos pela Plaza Mayor, pelos jardins do Palácio Real e provámos tapas pelo centro histórico antes de seguir viagem até Barcelona.',
+      'Em Barcelona perdemos a noção das horas entre a Sagrada Família, a Casa Batlló, o Park Güell, as bancas coloridas de La Boqueria e a vista aberta de Montjuïc sobre a cidade. De lá continuámos pelo Mediterrâneo através de Montpellier, Marselha e Nice até cruzar a fronteira para Itália por Génova, Parma e Bolonha.',
+      'Chegar a Veneza foi o ponto alto da viagem. Atravessar a Ponte de Rialto, ver os barcos deslizar pelo Grande Canal, caminhar com a Praça e o Campanário de São Marcos como pano de fundo e perdermo-nos nas ruelas estreitas e pontes calmas da cidade fez valer cada quilómetro na estrada.',
+      'No regresso para casa ainda passámos por Bérgamo, atravessámos o sul de França por Toulouse e fechámos a volta por Espanha através de Toledo e Badajoz até chegar de novo a Óbidos, com quatro países percorridos e a cabeça cheia de memórias.'
+    ],
+    placesTitle: 'Zonas e locais a visitar de Óbidos a Veneza',
+    places: [
+      'Madrid · Plaza Mayor, Palácio Real, jardins e tapas no centro histórico',
+      'Barcelona · Sagrada Família, Casa Batlló, Park Güell, La Boqueria e Montjuïc',
+      'Montpellier, Marselha e Nice · Travessia pela costa sul de França e Côte d\'Azur',
+      'Génova, Parma e Bolonha · Entrada pelo norte de Itália entre história e boa mesa',
+      'Veneza · Ponte de Rialto, Grande Canal, Praça de São Marcos, San Giorgio Maggiore e ruelas típicas',
+      'Bérgamo, Toulouse, Toledo e Badajoz · Regresso pelo interior de França e Espanha até Óbidos'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/veneza/01-veneza-ponte-rialto.webp',
+        thumb: '../assets/img/viagens/veneza/01-veneza-ponte-rialto-480.webp',
+        alt: 'A icónica Ponte de Rialto sobre o Grande Canal de Veneza sob céu azul',
+        caption: 'Veneza · A Ponte de Rialto sobre o Grande Canal, o grande destino desta viagem.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/02-madrid-nos-dois.webp',
+        alt: 'O Délcio e a Miriam a sorrir ao sol nos jardins de Madrid',
+        caption: 'Madrid · Primeira grande paragem da roadtrip, com sol e boa disposição.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/03-madrid-palacio-real.webp',
+        alt: 'Fachada do Palácio Real de Madrid vista a partir dos jardins',
+        caption: 'Madrid · Passeio tranquilo pelos jardins junto ao Palácio Real.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/04-madrid-plaza-mayor.webp',
+        alt: 'Casa de la Panadería na Plaza Mayor de Madrid sob céu azul',
+        caption: 'Madrid · A emblemática Plaza Mayor e as suas fachadas pintadas.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/05-madrid-centro-tapas.webp',
+        alt: 'Arquitetura histórica no centro de Madrid e prato de banderillas e tapas',
+        caption: 'Madrid · Entre ruas cheias de vida e paragens obrigatórias para tapas.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/06-barcelona-sagrada-familia.webp',
+        alt: 'Torres e detalhes esculpidos na fachada da Basílica da Sagrada Família em Barcelona',
+        caption: 'Barcelona · A Sagrada Família impressiona tanto vista ao longe como ao detalhe.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/07-barcelona-boqueria.webp',
+        alt: 'Movimento no Mercado de La Boqueria e bancas coloridas de doces e frutos secos',
+        caption: 'Barcelona · Cores, movimento e sabores no Mercado de La Boqueria.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/08-barcelona-gaudi.webp',
+        alt: 'Casa de conto de fadas à entrada do Park Güell e fachada colorida da Casa Batlló',
+        caption: 'Barcelona · O universo inconfundível de Gaudí no Park Güell e na Casa Batlló.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/09-barcelona-montjuic-vista.webp',
+        alt: 'Vista panorâmica desde Montjuïc sobre as fontes e a Plaça d\'Espanya em Barcelona',
+        caption: 'Barcelona · Vista aberta de Montjuïc sobre toda a cidade.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/10-barcelona-mnac.webp',
+        alt: 'Palácio Nacional de Montjuïc visto desde a avenida de acesso',
+        caption: 'Barcelona · O imponente Palácio Nacional no alto de Montjuïc.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/11-veneza-miriam-sao-marcos.webp',
+        alt: 'A Miriam a sorrir em Veneza com o Campanário de São Marcos e o Palácio Ducal ao fundo',
+        caption: 'Veneza · A chegar à lagoa com a Praça de São Marcos mesmo ali atrás.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/12-veneza-canais-barcos.webp',
+        alt: 'Canal veneziano ladeado por edifícios coloridos e barcos atracados',
+        caption: 'Veneza · Barcos, pontes e fachadas cheias de cor em cada canal.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/13-veneza-ponte-canal.webp',
+        alt: 'Ponte de pedra sobre um canal tranquilo de Veneza com fachadas antigas',
+        caption: 'Veneza · Os canais mais sossegados longe da confusão principal.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/14-veneza-san-giorgio.webp',
+        alt: 'Ilha e igreja de San Giorgio Maggiore vistas através da lagoa de Veneza',
+        caption: 'Veneza · A silhueta da Ilha de San Giorgio Maggiore sobre a lagoa.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/15-veneza-palacios-canal.webp',
+        alt: 'Palácios históricos venezianos alinhados à beira do Grande Canal',
+        caption: 'Veneza · Palácios centenários debruçados sobre a água.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/16-veneza-grande-canal.webp',
+        alt: 'Vista panorâmica do Grande Canal de Veneza cheio de barcos a partir da Ponte de Rialto',
+        caption: 'Veneza · O movimento constante do Grande Canal visto de cima.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/17-veneza-igreja-torre.webp',
+        alt: 'Interior de igreja histórica veneziana e torre sineira numa praça soalheira',
+        caption: 'Veneza · Igrejas cheias de história e praças calmas a cada esquina.'
+      },
+      {
+        src: '../assets/img/viagens/veneza/18-veneza-ruelas-mercado.webp',
+        alt: 'Movimento das bancas junto a Rialto e viela estreita tradicional de Veneza',
+        caption: 'Veneza · O melhor programa na cidade é mesmo perder-se pelas ruelas.'
+      }
+    ]
   }
 ];
