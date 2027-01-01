@@ -1287,5 +1287,184 @@ window.CT_VIAGENS = [
         caption: 'Walt Disney Studios · A Tower of Terror e o Faísca McQueen em ação.'
       }
     ]
+  },
+  {
+    id: 'tunisia-rumo-a-dakar',
+    title: 'Tunísia rumo a Dakar',
+    country: 'Tunísia · Argélia',
+    coords: [33.85, 8.15],
+    route: [
+      [36.8065, 10.1815],
+      [36.4000, 10.6167],
+      [35.8256, 10.6369],
+      [35.2964, 10.7069],
+      [34.7406, 10.7603],
+      [33.8815, 10.0982],
+      [33.5444, 9.9714],
+      [33.4663, 9.0203],
+      [33.7000, 8.4333],
+      [33.9197, 8.1335],
+      [33.9936, 7.8428],
+      [33.8731, 7.8777],
+      [33.7333, 7.6000],
+      [33.7192, 7.5308],
+      [33.5167, 6.9500],
+      [33.3683, 6.8674],
+      [33.4912, 6.7967],
+      [33.1944, 6.0914],
+      [33.1053, 6.0580],
+      [33.0167, 6.0167],
+      [32.9481, 5.9789],
+      [32.6134, 5.5125],
+      [32.1400, 5.3081],
+      [31.9493, 5.3250],
+      [31.6804, 6.0729]
+    ],
+    stops: [
+      'Túnis',
+      'Hammamet',
+      'Sousse',
+      'El Jem',
+      'Sfax',
+      'Gabès',
+      'Matmata',
+      'Douz',
+      'Chott el Djerid',
+      'Tozeur',
+      'Ong Jemel',
+      'Nefta',
+      'Hazoua',
+      'Taleb Larbi',
+      'Debila',
+      'El Oued',
+      'Guemar',
+      'Megarine',
+      'Touggourt',
+      'Témacine',
+      'Blidet Amor',
+      'El Hadjira',
+      'Ngoussa',
+      'Ouargla',
+      'Hassi Messaoud'
+    ],
+    summary: 'Uma aventura com um objetivo grande: ligar a Tunísia a Dakar pelo Sara. Por motivos pessoais ficou a meio caminho, mas a promessa mantém-se de pé para um dia a concluir.',
+    story: [
+      'Partimos de Túnis com um sonho ambicioso pela frente: atravessar o norte de África com destino a Dakar. Descemos primeiro pela costa por Hammamet, Sousse, El Jem, Sfax e Gabès, onde ainda trocámos a areia da praia, os barcos e os dromedários à beira-mar pelas primeiras estradas áridas do sul tunisino.',
+      'Em Matmata entrámos no universo das aldeias berberes e das casas trogloditas escavadas na própria rocha, como o Hotel Les Berbères. Seguimos depois para Douz, a porta do Sara, onde vestimos o turbante vermelho para enfrentar o sol e o vento entre dromedários e dunas de areia fina.',
+      'Atravessámos a planície infinita de sal de Chott el Djerid ao nascer do sol, passeámos de charrete pelos palmeirais cheios de tâmaras de Tozeur e lançámo-nos em 4x4 pelas pistas de Ong Jemel até aos antigos cenários de Star Wars no meio das dunas. Depois de Nefta cruzámos para a Argélia por Hazoua e Taleb Larbi, descendo por El Oued, Touggourt e Ouargla até à zona de Hassi Messaoud.',
+      'Por motivos pessoais não conseguimos levar esta viagem até ao fim, até Dakar. Ainda assim, cada quilómetro feito deixou marca para a vida e uma certeza que guardamos connosco: esta é uma história em aberto que um dia vamos voltar para terminar.'
+    ],
+    placesTitle: 'Zonas e locais a visitar neste percurso',
+    places: [
+      'Túnis, Hammamet e Sousse · Costa mediterrânica, praias e barcos tradicionais antes de rumar a sul',
+      'Matmata · Casas trogloditas berberes escavadas na rocha e Hotel Les Berbères',
+      'Douz · A porta do Sara, dunas douradas e passeios entre dromedários',
+      'Chott el Djerid · O grande lago salgado ao nascer do sol e o icónico barco no meio do sal',
+      'Tozeur, Ong Jemel e Nefta · Oásis de palmeiras, pistas em 4x4 e antigos cenários de Star Wars',
+      'El Oued, Touggourt, Ouargla e Hassi Messaoud · A entrada profunda no Sara argelino'
+    ],
+    images: [
+      {
+        src: '../assets/img/viagens/tunisia-dakar/01-chott-el-djerid-barco.webp',
+        thumb: '../assets/img/viagens/tunisia-dakar/01-chott-el-djerid-barco-480.webp',
+        alt: 'Barco de madeira com a bandeira da Tunísia no meio do lago salgado ao amanhecer',
+        caption: 'No lago salgado · O barco com a bandeira da Tunísia ao nascer do sol.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/02-praia-dromedarios-barco.webp',
+        alt: 'Dromedários na praia de areia branca e barco tradicional na costa da Tunísia',
+        caption: 'Costa tunisina · Antes de entrar no deserto, o contraste do mar e dos dromedários na praia.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/03-estrada-4x4-vilas.webp',
+        alt: 'Jipe 4x4 na estrada e rua movimentada numa vila pelo caminho',
+        caption: 'Na estrada · O 4x4 pronto para os quilómetros e a vida animada das vilas.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/04-oasis-palmeiras-charrete.webp',
+        alt: 'Passeio de charrete sob um arco num oásis e cacho de tâmaras nas palmeiras',
+        caption: 'Oásis · Sombra das palmeiras, passeio de charrete e tâmaras frescas.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/05-chott-el-djerid-sal.webp',
+        alt: 'Planície branca de sal e água no lago salgado do deserto',
+        caption: 'Lago salgado · Uma planície de sal que parece não ter fim.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/06-pistas-sara-4x4.webp',
+        alt: 'Jipes 4x4 a levantar poeira nas pistas de terra batida do Sara',
+        caption: 'Pistas do Sara · Poeira no retrovisor e horizonte livre à nossa frente.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/07-miriam-horizonte-deserto.webp',
+        alt: 'A Miriam a fotografar a imensidão plana do deserto do Sara',
+        caption: 'No deserto · A tentar guardar em fotografia uma imensidão que não cabe no ecrã.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/08-dunas-entardecer-sara.webp',
+        alt: 'Sol baixo no horizonte sobre trilhos na areia do deserto',
+        caption: 'Entardecer no Sara · A luz quente a baixar sobre as pistas de areia.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/09-miradouro-deserto-jipes.webp',
+        alt: 'Vista do alto de uma falésia sobre os jipes estacionados no meio do deserto ao pôr do sol',
+        caption: 'Fim de tarde · Vista lá de cima sobre a caravana de 4x4 no meio do nada.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/10-star-wars-deserto.webp',
+        alt: 'Antigos cenários de Star Wars nas dunas e pequeno café improvisado Cofee Star Wars no deserto',
+        caption: 'No meio das dunas · Cenários de cinema e um café improvável no coração do deserto.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/11-jipe-topo-duna.webp',
+        alt: 'Jipe 4x4 no topo de uma duna enorme de areia fina sob céu claro',
+        caption: 'Dunas · O 4x4 lá em cima na crista da areia.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/12-amanhecer-lago-salgado.webp',
+        alt: 'Nascer do sol laranja e dourado sobre a crosta de sal do deserto',
+        caption: 'Amanhecer · O sol a nascer devagar sobre a planície de sal.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/13-dromedarios-sara.webp',
+        alt: 'Dromedários brancos e castanhos descansando na areia dourada do Sara',
+        caption: 'Companheiros do deserto · Dromedários à espera na areia dourada.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/14-turbante-silhueta-duna.webp',
+        alt: 'O Délcio de turbante vermelho nas dunas e silhueta no topo de uma duna sob o sol',
+        caption: 'Sara · De turbante vermelho pronto para o sol e o vento das dunas.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/15-mesquita-montanhas-deserto.webp',
+        alt: 'Mesquita isolada junto à estrada e montanhas áridas no horizonte',
+        caption: 'Pelo caminho · Pequenas mesquitas e serras áridas ao longo da estrada.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/16-aldeias-berberes-montanhas.webp',
+        alt: 'Montanhas áridas com terraços antigos nas encostas do sul',
+        caption: 'Terras berberes · Encostas secas e paisagens que mudam a cada quilómetro.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/17-hotel-berberes-matmata.webp',
+        alt: 'Entrada branca do Hotel Les Berbères e interior de uma casa troglodita com tear tradicional',
+        caption: 'Casas berberes · Entrada do Hotel Les Berbères e o interior fresco escavado na terra.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/18-casas-trogloditas-matmata.webp',
+        alt: 'Fachadas de casas trogloditas escavadas na rocha com arcos brancos',
+        caption: 'Aldeias trogloditas · Casas escavadas na própria rocha para resistir ao calor.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/19-porta-azul-rocha.webp',
+        alt: 'Porta de madeira azul encravada numa parede rústica de barro e pedra',
+        caption: 'Detalhes · Uma porta azul que se destaca no meio dos tons de terra.'
+      },
+      {
+        src: '../assets/img/viagens/tunisia-dakar/20-vida-local-tunisia.webp',
+        alt: 'Homens a arranjar motorizadas na oficina de rua e viela tranquila numa vila local',
+        caption: 'Vida local · Retratos autênticos das ruas e das pessoas que encontrámos.'
+      }
+    ]
   }
 ];
